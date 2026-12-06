@@ -13,7 +13,10 @@ Design choices:
 
 import hashlib
 import json
+import os
+import threading
 import time
+from datetime import date
 from typing import Literal, Optional, get_args
 
 from pydantic import BaseModel
@@ -111,20 +114,43 @@ def _build_prompt(text, normalised, sender):
 # ---------------------------------------------------------------------------
 STATS = {"calls": 0, "cache_hits": 0, "input_tokens": 0, "output_tokens": 0, "seconds": 0.0}
 _cache = None
+_lock = threading.Lock()                 # the hosted app serves many visitors from one process
+_today = {"date": None, "calls": 0}      # Gemini calls made today (for LLM_DAILY_LIMIT)
 
 
 def _load_cache():
     global _cache
     if _cache is None:
         path = config.LLM_CACHE_FILE
-        _cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        try:
+            _cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        except ValueError:               # a damaged file must never stop the bot
+            _cache = {}
     return _cache
 
 
 def _save_cache():
-    config.LLM_CACHE_FILE.parent.mkdir(exist_ok=True)
-    config.LLM_CACHE_FILE.write_text(json.dumps(_cache, ensure_ascii=False, indent=1),
-                                     encoding="utf-8")
+    """Write to a temp file, then swap it in: a reader never sees a half-written file."""
+    with _lock:
+        path = config.LLM_CACHE_FILE
+        path.parent.mkdir(exist_ok=True)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(_cache, ensure_ascii=False, indent=1), encoding="utf-8")
+        os.replace(tmp, path)
+
+
+def calls_today():
+    return _today["calls"] if _today["date"] == date.today() else 0
+
+
+def _count_call():
+    """Enforce LLM_DAILY_LIMIT: past it, raise, and the hybrid parser falls back to rules."""
+    with _lock:
+        if _today["date"] != date.today():
+            _today.update(date=date.today(), calls=0)
+        if config.LLM_DAILY_LIMIT is not None and _today["calls"] >= config.LLM_DAILY_LIMIT:
+            raise RuntimeError("daily Gemini call limit reached")
+        _today["calls"] += 1
 
 
 _client = None
@@ -137,6 +163,7 @@ def _call_gemini(prompt):
 
     if not config.GEMINI_API_KEY:
         raise RuntimeError("GEMINI_API_KEY is not set (put it in .env)")
+    _count_call()
     if _client is None:
         _client = genai.Client(api_key=config.GEMINI_API_KEY)
 
@@ -147,8 +174,8 @@ def _call_gemini(prompt):
         temperature=0,
         thinking_config=types.ThinkingConfig(thinking_level="minimal"),
     )
-    delay = 5
-    for attempt in range(5):
+    delay, retries = 5, config.LLM_RETRIES
+    for attempt in range(retries + 1):
         try:
             start = time.time()
             r = _client.models.generate_content(model=config.GEMINI_MODEL, contents=prompt, config=cfg)
@@ -159,7 +186,7 @@ def _call_gemini(prompt):
                     "seconds": round(time.time() - start, 2)}
         except Exception as e:  # rate limit / temporary outage -> wait and retry
             msg = str(e)
-            if attempt < 4 and any(code in msg for code in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE")):
+            if attempt < retries and any(code in msg for code in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE")):
                 time.sleep(delay)
                 delay *= 2
                 continue

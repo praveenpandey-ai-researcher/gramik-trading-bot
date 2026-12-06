@@ -7,11 +7,25 @@ Two phones side by side (e.g. a vendor and a buyer), so a deal shows up on both.
 Sidebar: the live rate board, confirmed deals, and settings.
 """
 
+import os
+
 import streamlit as st
 
-from gramik.board import RateBoard
-from gramik.bot import TradingBot
-from gramik.demo import DEMO_USERS, seed
+# Hosted on Streamlit Community Cloud: settings come from the app's private "Secrets" box.
+# They must be in the environment BEFORE the gramik modules load their config.
+try:
+    for _key in ("GEMINI_API_KEY", "GEMINI_MODEL", "LLM_DAILY_LIMIT"):
+        if _key in st.secrets:
+            os.environ.setdefault(_key, str(st.secrets[_key]))
+except Exception:            # no secrets file when running locally: .env is used instead
+    pass
+os.environ.setdefault("LLM_DAILY_LIMIT", "500")   # cost guard: ~Rs 11/day at most, then rules only
+os.environ.setdefault("LLM_RETRIES", "1")         # don't keep a visitor waiting on rate limits
+
+from gramik import config, llm_parser  # noqa: E402  (must come after the settings above)
+from gramik.board import RateBoard  # noqa: E402
+from gramik.bot import TradingBot  # noqa: E402
+from gramik.demo import DEMO_USERS, seed  # noqa: E402
 
 st.set_page_config(page_title="Gramik Trading Bot", page_icon="🌾", layout="wide")
 
@@ -59,6 +73,11 @@ with st.sidebar:
                     help="hybrid = rules first, Gemini when unsure. rules = no AI at all.")
     bot.parser_mode = mode
     show_parsed = st.checkbox("Show what the bot understood", value=False)
+    if config.GEMINI_API_KEY:
+        st.caption(f"Gemini calls today: {llm_parser.calls_today()} / {config.LLM_DAILY_LIMIT or '∞'}"
+                   " (after the limit: rules only)")
+    else:
+        st.caption("No Gemini key: running on rules only.")
     if st.button("🔄 Reset demo"):
         st.session_state.bot = new_bot(mode)
         st.rerun()

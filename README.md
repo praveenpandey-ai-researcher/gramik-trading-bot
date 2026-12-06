@@ -27,6 +27,19 @@ python -m eval.evaluate     # parser accuracy -> eval/results.md
 The accuracy numbers reproduce **without a key**. Gemini's answers to the test messages are saved in
 `eval/llm_cache.json`, so the evaluation needs no API calls and gives the same numbers every time.
 
+### Hosting (Streamlit Community Cloud)
+
+The app runs as-is on [Streamlit Community Cloud](https://share.streamlit.io): main file `app.py`,
+Python 3.12. The Gemini key goes in the app's **Secrets** box, never in the repo:
+
+```toml
+GEMINI_API_KEY = "your-key"
+LLM_DAILY_LIMIT = "500"   # optional: max Gemini calls per day, then rules only (default 500)
+```
+
+Every visitor gets their own fresh demo board. Past the daily limit, the bot keeps working on rules
+only, so a public link can't run up costs (500 calls ≈ ₹11 a day at most).
+
 ### Demo script (the screen recording follows this)
 
 | Step | Phone | Type |
