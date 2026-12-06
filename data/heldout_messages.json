@@ -1,0 +1,174 @@
+[
+  {"id": 101, "category": "hinglish", "lang": "hinglish", "sender": "Rawat Khad Bhandar",
+   "text": "Bhaiya DAP ka maal aa gaya hai 1340 me, 150 bori pada hai godown me. Hardoi",
+   "intent": "new_listing", "vendor": "Rawat Khad Bhandar", "location": "Hardoi",
+   "items": [{"product": "DAP", "price": 1340, "qty": 150}]},
+
+  {"id": 102, "category": "typos", "lang": "hinglish", "sender": "Tiwari Krishi Seva",
+   "text": "urea rate 262 hai humare yaha, 600 bag stock, Raibareli",
+   "intent": "new_listing", "vendor": "Tiwari Krishi Seva", "location": "Raebareli",
+   "items": [{"product": "UREA", "price": 262, "qty": 600}]},
+
+  {"id": 103, "category": "buy", "lang": "hinglish", "sender": "Pradeep Singh",
+   "text": "Lucknow mein 40 bori DAP chahiye kal subah tak",
+   "intent": "buy", "vendor": null, "location": "Lucknow",
+   "items": [{"product": "DAP", "price": null, "qty": 40}]},
+
+  {"id": 104, "category": "price_check", "lang": "hinglish", "sender": "Pradeep Singh",
+   "text": "DAP ka kya chal raha hai bhai sitapur side",
+   "intent": "price_check", "vendor": null, "location": "Sitapur",
+   "items": [{"product": "DAP", "price": null, "qty": null}]},
+
+  {"id": 105, "category": "remove", "lang": "hinglish", "sender": "Tiwari Krishi Seva",
+   "text": "urea nikal gaya saara, list se hatao",
+   "intent": "remove", "vendor": "Tiwari Krishi Seva", "location": null,
+   "items": [{"product": "UREA", "price": null, "qty": null}]},
+
+  {"id": 106, "category": "update", "lang": "hinglish", "sender": "Rawat Khad Bhandar",
+   "text": "rate kam kar diya DAP ka, 1320 lagao",
+   "intent": "update", "vendor": "Rawat Khad Bhandar", "location": null,
+   "items": [{"product": "DAP", "price": 1320, "qty": null}]},
+
+  {"id": 107, "category": "english", "lang": "en", "sender": "Bajpai Fertilizers",
+   "text": "dap 1345/bag 75 bags unnao",
+   "intent": "new_listing", "vendor": "Bajpai Fertilizers", "location": "Unnao",
+   "items": [{"product": "DAP", "price": 1345, "qty": 75}]},
+
+  {"id": 108, "category": "english", "lang": "en", "sender": "Sharma Retail",
+   "text": "Need DAP 500 bags urgently, Kanpur side",
+   "intent": "buy", "vendor": null, "location": "Kanpur",
+   "items": [{"product": "DAP", "price": null, "qty": 500}]},
+
+  {"id": 109, "category": "english", "lang": "en", "sender": "Sharma Retail",
+   "text": "Hello, what's urea going for in Barabanki these days?",
+   "intent": "price_check", "vendor": null, "location": "Barabanki",
+   "items": [{"product": "UREA", "price": null, "qty": null}]},
+
+  {"id": 110, "category": "hindi", "lang": "hi", "sender": "Rawat Khad Bhandar",
+   "text": "यूरिया 270 रु बोरी, स्टॉक 300, हरदोई",
+   "intent": "new_listing", "vendor": "Rawat Khad Bhandar", "location": "Hardoi",
+   "items": [{"product": "UREA", "price": 270, "qty": 300}],
+   "notes": "'270 रु बोरी' = Rs 270 per bag; the stock word comes before the number"},
+
+  {"id": 111, "category": "hindi", "lang": "hi", "sender": "Pradeep Singh",
+   "text": "डीएपी चाहिए 60 बोरी, कानपुर में",
+   "intent": "buy", "vendor": null, "location": "Kanpur",
+   "items": [{"product": "DAP", "price": null, "qty": 60}]},
+
+  {"id": 112, "category": "hindi", "lang": "hi", "sender": "Tiwari Krishi Seva",
+   "text": "यूरिया खत्म, लिस्ट से हटा दो",
+   "intent": "remove", "vendor": "Tiwari Krishi Seva", "location": null,
+   "items": [{"product": "UREA", "price": null, "qty": null}]},
+
+  {"id": 113, "category": "update", "lang": "hinglish", "sender": "Bajpai Fertilizers",
+   "text": "DAP ka bhav 1355 kar diya hai ab",
+   "intent": "update", "vendor": "Bajpai Fertilizers", "location": null,
+   "items": [{"product": "DAP", "price": 1355, "qty": null}]},
+
+  {"id": 114, "category": "per_kg", "lang": "hinglish", "sender": "Chauhan Beej Bhandar",
+   "text": "Yuriya 5.8 kilo ke rate se, 200 bori, Sitapur",
+   "intent": "new_listing", "vendor": "Chauhan Beej Bhandar", "location": "Sitapur",
+   "items": [{"product": "UREA", "price": 261, "qty": 200}],
+   "notes": "5.8/kg x 45kg = 261/bag"},
+
+  {"id": 115, "category": "per_kg", "lang": "en", "sender": "Srivastava Agro",
+   "text": "DAP 28/kg, 100 bag, Lucknow",
+   "intent": "new_listing", "vendor": "Srivastava Agro", "location": "Lucknow",
+   "items": [{"product": "DAP", "price": 1400, "qty": 100}],
+   "notes": "28/kg x 50kg = 1400/bag"},
+
+  {"id": 116, "category": "two_products", "lang": "hinglish", "sender": "Saxena Agri Inputs",
+   "text": "dap 1338 urea 264, dono 120 120 bag, kanpur",
+   "intent": "new_listing", "vendor": "Saxena Agri Inputs", "location": "Kanpur",
+   "items": [{"product": "DAP", "price": 1338, "qty": 120},
+             {"product": "UREA", "price": 264, "qty": 120}],
+   "notes": "'120 120' without a dash means 120 each"},
+
+  {"id": 117, "category": "two_products", "lang": "hinglish", "sender": "Sharma Retail",
+   "text": "urea aur dap chahiye - urea 100 bag, dap 50 bag, Unnao",
+   "intent": "buy", "vendor": null, "location": "Unnao",
+   "items": [{"product": "UREA", "price": null, "qty": 100},
+             {"product": "DAP", "price": null, "qty": 50}],
+   "notes": "each product is named twice; quantities follow the second mention"},
+
+  {"id": 118, "category": "buy", "lang": "hinglish", "sender": "Pradeep Singh",
+   "text": "Mujhe DAP lena hai 300 bori, Barabanki mein",
+   "intent": "buy", "vendor": null, "location": "Barabanki",
+   "items": [{"product": "DAP", "price": null, "qty": 300}]},
+
+  {"id": 119, "category": "buy", "lang": "hinglish", "sender": "Sharma Retail",
+   "text": "Kya Lucknow me koi urea de raha hai? 150 bag ki zarurat hai",
+   "intent": "buy", "vendor": null, "location": "Lucknow",
+   "items": [{"product": "UREA", "price": null, "qty": 150}],
+   "notes": "'zarurat hai' = need; no usual buy keyword"},
+
+  {"id": 120, "category": "update", "lang": "hinglish", "sender": "Srivastava Agro",
+   "text": "DAP stock update - ab 40 bag hi hai",
+   "intent": "update", "vendor": "Srivastava Agro", "location": null,
+   "items": [{"product": "DAP", "price": null, "qty": 40}]},
+
+  {"id": 121, "category": "update", "lang": "hinglish", "sender": "Chauhan Beej Bhandar",
+   "text": "Urea ka rate 268 se 272 kar do",
+   "intent": "update", "vendor": "Chauhan Beej Bhandar", "location": null,
+   "items": [{"product": "UREA", "price": 272, "qty": null}],
+   "notes": "old price 268, new price 272"},
+
+  {"id": 122, "category": "confirm", "lang": "hinglish", "sender": "Bajpai Fertilizers",
+   "text": "ok ji",
+   "intent": "confirm_yes", "vendor": null, "location": null, "items": []},
+
+  {"id": 123, "category": "confirm", "lang": "hinglish", "sender": "Rawat Khad Bhandar",
+   "text": "galat hai, 250 bori hai 200 nahi",
+   "intent": "confirm_no", "vendor": null, "location": null,
+   "items": [{"product": null, "price": null, "qty": 250}],
+   "notes": "no + corrected quantity"},
+
+  {"id": 124, "category": "confirm", "lang": "hinglish", "sender": "Tiwari Krishi Seva",
+   "text": "theek hai, laga do",
+   "intent": "confirm_yes", "vendor": null, "location": null, "items": []},
+
+  {"id": 125, "category": "tricky", "lang": "en", "sender": "+91 97XXXXXX22",
+   "text": "Saxena Agri Inputs Kanpur - DAP rate 1350, stock 220 bags",
+   "intent": "new_listing", "vendor": "Saxena Agri Inputs", "location": "Kanpur",
+   "items": [{"product": "DAP", "price": 1350, "qty": 220}]},
+
+  {"id": 126, "category": "tricky", "lang": "hinglish", "sender": "Chauhan Beej Bhandar",
+   "text": "dap ek hazaar teen sau chalis me 100 bori",
+   "intent": "new_listing", "vendor": "Chauhan Beej Bhandar", "location": null,
+   "items": [{"product": "DAP", "price": 1340, "qty": 100}],
+   "notes": "ek hazaar teen sau chalis = 1340"},
+
+  {"id": 127, "category": "tricky", "lang": "en", "sender": "Srivastava Agro",
+   "text": "DAP 1350, Urea 268",
+   "intent": "new_listing", "vendor": "Srivastava Agro", "location": null,
+   "items": [{"product": "DAP", "price": 1350, "qty": null},
+             {"product": "UREA", "price": 268, "qty": null}],
+   "notes": "no stock, no location: the bot should ask"},
+
+  {"id": 128, "category": "tricky", "lang": "en", "sender": "Rawat Khad Bhandar",
+   "text": "Diammonium 1342 rate 90 bag Hardoi",
+   "intent": "new_listing", "vendor": "Rawat Khad Bhandar", "location": "Hardoi",
+   "items": [{"product": "DAP", "price": 1342, "qty": 90}],
+   "notes": "full chemical name instead of 'DAP'"},
+
+  {"id": 129, "category": "english", "lang": "en", "sender": "Bajpai Fertilizers",
+   "text": "Urea 45 kg bag 266 rupees, 350 bags available in Ayodhya",
+   "intent": "new_listing", "vendor": "Bajpai Fertilizers", "location": "Ayodhya",
+   "items": [{"product": "UREA", "price": 266, "qty": 350}]},
+
+  {"id": 130, "category": "remove", "lang": "hinglish", "sender": "Srivastava Agro",
+   "text": "kal se DAP band, maal khatam",
+   "intent": "remove", "vendor": "Srivastava Agro", "location": null,
+   "items": [{"product": "DAP", "price": null, "qty": null}]},
+
+  {"id": 131, "category": "tricky", "lang": "hinglish", "sender": "Sharma Retail",
+   "text": "Gorakhpur me DAP chahiye 100 bag",
+   "intent": "buy", "vendor": null, "location": null,
+   "items": [{"product": "DAP", "price": null, "qty": 100}],
+   "notes": "district outside the 8 we serve -> location null"},
+
+  {"id": 132, "category": "hinglish", "lang": "hinglish", "sender": "Srivastava Agro",
+   "text": "aaj DAP 1335 me de denge, 80 bori, Lko",
+   "intent": "new_listing", "vendor": "Srivastava Agro", "location": "Lucknow",
+   "items": [{"product": "DAP", "price": 1335, "qty": 80}]}
+]

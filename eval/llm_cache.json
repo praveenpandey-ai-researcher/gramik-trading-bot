@@ -1,0 +1,2120 @@
+{
+ "13774759809811d4ba74ae77d51741ec87f9e83fcde638766c79ee4e618a91b9": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": null,\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": \"bag\",\n      \"qty\": 200\n    }\n  ]\n}",
+  "input_tokens": 881,
+  "output_tokens": 88,
+  "seconds": 0.98
+ },
+ "9ed12b6d91d405bf6ab83b6441b96bddd1e2399ec14cb1574c8e0c423651524b": {
+  "text": "{\"intent\": \"confirm_no\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": null, \"price\": 1340, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 879,
+  "output_tokens": 51,
+  "seconds": 0.63
+ },
+ "7c511731e3bb910ac5b09d44e1f078faab148a7442fdce08eac5f699e38e04fb": {
+  "text": "{\n  \"intent\": \"price_check\",\n  \"vendor_in_text\": null,\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": null,\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 863,
+  "output_tokens": 75,
+  "seconds": 0.65
+ },
+ "8f27a37067785775c8a44631beb6ba7e10e677867609de65bc84efc2dbf4acd4": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": null, \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": 27, \"price_unit\": \"kg\", \"qty\": 200}]}",
+  "input_tokens": 881,
+  "output_tokens": 57,
+  "seconds": 0.57
+ },
+ "3fb25d0cb0d89e70e31705b75cbc7f87c5039fd2ec12b3a29112683cc2c492fd": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200}]}",
+  "input_tokens": 892,
+  "output_tokens": 66,
+  "seconds": 1.13
+ },
+ "955a50ebdcf171fc3333cabbc78b2796b36c321ba8d640f471bfacf09d47ea96": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": \"bag\", \"qty\": 500}]}",
+  "input_tokens": 896,
+  "output_tokens": 64,
+  "seconds": 0.96
+ },
+ "183616ab21e6accedf11e226377d59d4d29fdd2b6e48bcae2abada8d358c0bd8": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 250}]}",
+  "input_tokens": 868,
+  "output_tokens": 52,
+  "seconds": 0.85
+ },
+ "25a6f9445e2645f6c2794974cfe34ccc296e837afe218b7d68cf749014431826": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 870,
+  "output_tokens": 51,
+  "seconds": 0.6
+ },
+ "716af60fef20e1923ab1be5c8bfcd2168ae3c0c962480f83b6190818df7a1359": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 866,
+  "output_tokens": 52,
+  "seconds": 0.67
+ },
+ "6fef0cc8776a33d4a307d9f6e7edef7392a3a2eb94f22f42737a81ef0c44c57a": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": \"bag\", \"qty\": 80}]}",
+  "input_tokens": 882,
+  "output_tokens": 59,
+  "seconds": 0.58
+ },
+ "283c31fba163cba28b6c157f4aae80971a83db7e1a521ef6099878ae74c9dfd6": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200}]}",
+  "input_tokens": 886,
+  "output_tokens": 66,
+  "seconds": 0.89
+ },
+ "1abff24b018721bed610f66e48994c4562f6d75f15087892e193b55f02da21bb": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 250}]}",
+  "input_tokens": 866,
+  "output_tokens": 52,
+  "seconds": 0.76
+ },
+ "9de2cfcca6e140bbaeb01e1030c1e1ba40e331015cee0b7b6856ceb85d505f47": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Shukla Agro Agency\",\n  \"location\": \"Lucknow\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1330,\n      \"price_unit\": null,\n      \"qty\": 80\n    }\n  ]\n}",
+  "input_tokens": 884,
+  "output_tokens": 90,
+  "seconds": 0.73
+ },
+ "3c0a85b6ed55cf5240663de3901dc434fae639ee25299018370605cb06d0f44e": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": null, \"qty\": 150}]}",
+  "input_tokens": 884,
+  "output_tokens": 62,
+  "seconds": 0.54
+ },
+ "e5bd2487e04231907b9c6be974639e88a70b4b06cfe0f4cb68f89599959ee972": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 868,
+  "output_tokens": 49,
+  "seconds": 0.7
+ },
+ "47d641a95d7436297b12e45726f919e19035908cc89357f41581f8b9b2b575e2": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 100}]}",
+  "input_tokens": 884,
+  "output_tokens": 53,
+  "seconds": 0.69
+ },
+ "f1a0fd8ed215e147a87b59a948d99aafdd72ab1149e1d91dc4a4ad37a73d5574": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 872,
+  "output_tokens": 53,
+  "seconds": 0.58
+ },
+ "7b74ba87b7dd1bb1a89c5b3599bcb3974dfa9910654190a6eb68ce2cb20040fb": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1360,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 874,
+  "output_tokens": 85,
+  "seconds": 0.67
+ },
+ "958e81240d834b975ad017adde4a8a10f84c8b4e129fd38930fd6d8a15b99c61": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Gupta Fertilizers\",\n  \"location\": \"Unnao\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1345,\n      \"price_unit\": \"bag\",\n      \"qty\": 120\n    }\n  ]\n}",
+  "input_tokens": 886,
+  "output_tokens": 92,
+  "seconds": 0.73
+ },
+ "25b2b2bef1e0f5d14e8b3067365ba88d2a2d08e7415003bee4bcc58f44d82464": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Maurya Traders\", \"location\": \"Raebareli\", \"items\": [{\"product\": \"UREA\", \"price\": 268, \"price_unit\": null, \"qty\": 400}]}",
+  "input_tokens": 886,
+  "output_tokens": 62,
+  "seconds": 0.62
+ },
+ "a2a8f6a4e84eb14c60872f72de4ccfe971dd4e284a206c7c16232f239e3969d8": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Imran Traders\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 50}]}",
+  "input_tokens": 869,
+  "output_tokens": 54,
+  "seconds": 1.0
+ },
+ "544f5b7ee05d18a0dc57880b88035dc7e943bda7ffaa13c156be626412b18e69": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200}]}",
+  "input_tokens": 890,
+  "output_tokens": 66,
+  "seconds": 0.95
+ },
+ "f529ea70bfc339726b9e2462c577fa89d5a7388f3e705b13d800b2479cb46bff": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": \"bag\", \"qty\": 150}]}",
+  "input_tokens": 883,
+  "output_tokens": 63,
+  "seconds": 1.13
+ },
+ "111ab7561b785455e2207b5574ae1eefbc86b45e45206ba96687d7dbf0d39732": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Sunita Devi Khad Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 100}]}",
+  "input_tokens": 880,
+  "output_tokens": 59,
+  "seconds": 0.63
+ },
+ "a6779586aff6547d842499ec753a5f840e8f859921efefab6c310d4597ca0b8d": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 867,
+  "output_tokens": 51,
+  "seconds": 0.75
+ },
+ "cec104392f3770b003f83b8085d1d54c255e8e5ce817a09cb3a70861488d9294": {
+  "text": "{\n  \"intent\": \"remove\",\n  \"vendor_in_text\": \"Shukla Agro Agency\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 860,
+  "output_tokens": 80,
+  "seconds": 0.9
+ },
+ "7f55ded77d10c8d6d96b6993d2cfe1cee958ccdd5d8708b6c7f9a48714074534": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Gupta Fertilizers\", \"location\": \"Unnao\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": \"bag\", \"qty\": 90}]}",
+  "input_tokens": 883,
+  "output_tokens": 63,
+  "seconds": 0.79
+ },
+ "c9326a73e2a1c610fc22cad2fcf67ac484366783c070d10ff7f492f8ed66a6ad": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200}]}",
+  "input_tokens": 884,
+  "output_tokens": 66,
+  "seconds": 0.73
+ },
+ "e72e9586fd07f164e493fe50eb031228115391db0de8a5239aec124ffc9dc2cf": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": \"bag\", \"qty\": 150}]}",
+  "input_tokens": 881,
+  "output_tokens": 63,
+  "seconds": 0.8
+ },
+ "aab615ec6943c6cf52ce46aaad82717d6063d41bf6d04bcbbafa5bd4650a2142": {
+  "text": "{\n  \"intent\": \"price_check\",\n  \"vendor_in_text\": \"Sunita Devi Khad Bhandar\",\n  \"location\": \"Sitapur\",\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 872,
+  "output_tokens": 86,
+  "seconds": 0.75
+ },
+ "03c898cad70c7e8331d2763b0485d22e838b5cae0673af236cbd25cb72572ce2": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": \"bag\", \"qty\": 60}]}",
+  "input_tokens": 882,
+  "output_tokens": 64,
+  "seconds": 0.64
+ },
+ "0452694266ed287f2ec278bed853b1feacdd57a0b0d937b3044a7f4a8fc64511": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Gupta Fertilizers\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1355,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 878,
+  "output_tokens": 83,
+  "seconds": 0.67
+ },
+ "45b28f6eecdd9406eb7db000bb0a61c842868a2fa46450041d8cfa112fdde15e": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Unnao\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 300}]}",
+  "input_tokens": 872,
+  "output_tokens": 53,
+  "seconds": 0.53
+ },
+ "cbbace4ddadb90de6ee68525b755965bf69ed16cbf498f2aeb7162538611ab35": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200}, {\"product\": \"UREA\", \"price\": 270, \"price_unit\": \"bag\", \"qty\": 300}]}",
+  "input_tokens": 908,
+  "output_tokens": 97,
+  "seconds": 0.75
+ },
+ "c29c01dd350f5cc3cc95d1bb1fc9a53348f894beccc63baefc60b12ced142b05": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 1335, \"price_unit\": \"bag\", \"qty\": 100}, {\"product\": \"UREA\", \"price\": 266, \"price_unit\": \"bag\", \"qty\": 250}]}",
+  "input_tokens": 911,
+  "output_tokens": 95,
+  "seconds": 0.64
+ },
+ "b1de366bfd7df1ca6bdac881695ce43fc44bf482cd5d72c19331f6ca219c72e4": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Imran Traders\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 100}, {\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 100}]}",
+  "input_tokens": 880,
+  "output_tokens": 82,
+  "seconds": 0.72
+ },
+ "70350f17be636ca4c38da184917f091862af07f7dcbeb9154fdda9f8d88be4cc": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": \"bag\", \"qty\": 150}, {\"product\": \"UREA\", \"price\": 268, \"price_unit\": \"bag\", \"qty\": 150}]}",
+  "input_tokens": 904,
+  "output_tokens": 94,
+  "seconds": 0.69
+ },
+ "1d76a947465443dc4270208d347e3b7298e26a8bdc4116170ad7be79f9605941": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": \"bag\", \"qty\": 80}, {\"product\": \"DAP\", \"price\": 1330, \"price_unit\": \"bag\", \"qty\": 80}]}",
+  "input_tokens": 896,
+  "output_tokens": 93,
+  "seconds": 0.8
+ },
+ "5c7d1de02d1bc86d53476157e18109e579040c53fbb341419da13b1a2f7b9d34": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Verma Beej Bhandar\",\n  \"location\": \"Sitapur\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 27,\n      \"price_unit\": \"kg\",\n      \"qty\": 200\n    }\n  ]\n}",
+  "input_tokens": 884,
+  "output_tokens": 91,
+  "seconds": 1.05
+ },
+ "74a272d94fedb92a570e1bd6faa99fa42c6f9ccfee9174f33ebf68908abc6fe2": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Khan Khad Store\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"UREA\", \"price\": 6, \"price_unit\": \"kg\", \"qty\": 300}]}",
+  "input_tokens": 881,
+  "output_tokens": 60,
+  "seconds": 0.62
+ },
+ "fd742bbb7bb05e60db935fbfb31db18cc859cfc27d30590ad2b04b13ceb39571": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Maurya Traders\", \"location\": \"Raebareli\", \"items\": [{\"product\": \"DAP\", \"price\": 26.8, \"price_unit\": \"kg\", \"qty\": 150}]}",
+  "input_tokens": 889,
+  "output_tokens": 64,
+  "seconds": 0.85
+ },
+ "ff3830560371bf786820d8c46c72c839b536f9bf4d05c7cb86b8d6630e5ef671": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": 6, \"price_unit\": \"kg\", \"qty\": 500}]}",
+  "input_tokens": 884,
+  "output_tokens": 62,
+  "seconds": 0.59
+ },
+ "c42135a32bdbf6b3dbfaccd9264aeaed3685559e450cb2083b43b8e60a6a76d6": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Gupta Fertilizers\", \"location\": \"Unnao\", \"items\": [{\"product\": \"DAP\", \"price\": 27, \"price_unit\": \"kg\", \"qty\": 90}]}",
+  "input_tokens": 892,
+  "output_tokens": 61,
+  "seconds": 1.28
+ },
+ "623fedddba829d48c4f89dffdd0bb150669f542826fd2d8e87a86e36024e1107": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"UREA\", \"price\": 5.9, \"price_unit\": \"kg\", \"qty\": 250}]}",
+  "input_tokens": 882,
+  "output_tokens": 62,
+  "seconds": 0.62
+ },
+ "ebe1fcc36d465e44ae4e972cd046e971fa906aee840485343de10e8ea98f7354": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 120\n    }\n  ]\n}",
+  "input_tokens": 874,
+  "output_tokens": 84,
+  "seconds": 0.86
+ },
+ "94648a856d06972103700afb9adb39929188b4bd0bca4dd2530bc18a4b52e179": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Khan Khad Store\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": 275,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 873,
+  "output_tokens": 82,
+  "seconds": 0.65
+ },
+ "b62ba184251f9b9a183612ebc6c3d3717f945478d8c2e8998f8f9c5d7421e97a": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Saxena Agri Inputs\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1365,\n      \"price_unit\": \"bag\",\n      \"qty\": 180\n    }\n  ]\n}",
+  "input_tokens": 881,
+  "output_tokens": 87,
+  "seconds": 0.75
+ },
+ "602dd0d5e5cf5cb87341a3fdc674532b21190ad45107a0204c37462332fa16cf": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 871,
+  "output_tokens": 51,
+  "seconds": 0.58
+ },
+ "092069e666ee680106f91456dbdf011696814cc2be0fc505987430cfea5db059": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Nishad Kisan Seva Kendra\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 875,
+  "output_tokens": 54,
+  "seconds": 0.69
+ },
+ "b0f4dfb6ca03255e8100b909d93f2518de7f2f25e20639bb2363c89ef577e86c": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Maurya Traders\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 854,
+  "output_tokens": 50,
+  "seconds": 0.99
+ },
+ "e41d3b0805cae1e86eafd94e15d6140604f486743b1b8b7402a20f61df72e95b": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 250}]}",
+  "input_tokens": 873,
+  "output_tokens": 52,
+  "seconds": 0.56
+ },
+ "ae2ec0618662acc614c537ba8b5ca75eecb0ac0dded97ea5f6fc6315855b88de": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Mohan Lal Kisan Store\", \"location\": \"Ayodhya\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 200}]}",
+  "input_tokens": 873,
+  "output_tokens": 57,
+  "seconds": 0.89
+ },
+ "dfb5d342a84054910729fce661e678d2c73f87f440b9c4ae6930233414d0414b": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 250}]}",
+  "input_tokens": 871,
+  "output_tokens": 53,
+  "seconds": 0.63
+ },
+ "4e9e84530c34fae7ac3f72dbda4452b70d1a3f94830ee832f911106576de358b": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 867,
+  "output_tokens": 51,
+  "seconds": 0.64
+ },
+ "695e3b87d816d73ec9291544eb69a4913a22e4b5cda2d449657a23f1982a3759": {
+  "text": "{\n  \"intent\": \"price_check\",\n  \"vendor_in_text\": null,\n  \"location\": \"Kanpur\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 861,
+  "output_tokens": 79,
+  "seconds": 0.62
+ },
+ "af782b9332c80331fd3fa39d6c27f3ad2151d69cdec857e3abe1116f2241bcf9": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": []}",
+  "input_tokens": 856,
+  "output_tokens": 33,
+  "seconds": 0.6
+ },
+ "3a6b31a92130c8fed8e41c5cdcbf68d6624164db5ab461138ce6027ac7188484": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": []}",
+  "input_tokens": 858,
+  "output_tokens": 32,
+  "seconds": 0.65
+ },
+ "455b2aea2725a05fb5f0be4859c4c836dcdeef16c9ed5ae207c097ccd1bd5abc": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Gupta Fertilizers\", \"location\": null, \"items\": []}",
+  "input_tokens": 852,
+  "output_tokens": 31,
+  "seconds": 0.53
+ },
+ "abbbf1661e3294361a772daa81fdb8dfc28c5b20eb5d9721f8c9823d5cbc909f": {
+  "text": "{\n  \"intent\": \"confirm_no\",\n  \"vendor_in_text\": \"Verma Beej Bhandar\",\n  \"location\": null,\n  \"items\": []\n}",
+  "input_tokens": 854,
+  "output_tokens": 43,
+  "seconds": 0.91
+ },
+ "0862e1a648fcf35c0fec5daf369bbddf2e4857362b5a8499bc87ddbfedd4da31": {
+  "text": "{\"intent\": \"confirm_no\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": null, \"price\": 1340, \"price_unit\": \"bag\", \"qty\": null}]}",
+  "input_tokens": 880,
+  "output_tokens": 57,
+  "seconds": 0.65
+ },
+ "bca9a990cc1e0fe125ac5314a8656529c33a76d4919c4740ec438d9c10596908": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": null, \"items\": []}",
+  "input_tokens": 857,
+  "output_tokens": 32,
+  "seconds": 0.65
+ },
+ "6fccd58238aac78e4474c8c5cf3adf88ac288f793c546dcd35a0ebf477882a17": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200}]}",
+  "input_tokens": 884,
+  "output_tokens": 66,
+  "seconds": 0.62
+ },
+ "0221260d0dfb2ee77813ef6417a5d11b5e5568940a0388c63bcd09b658b5d589": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Gupta Fertilizers\", \"location\": \"Unnao\", \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": null, \"qty\": 300}]}",
+  "input_tokens": 882,
+  "output_tokens": 62,
+  "seconds": 0.66
+ },
+ "8577b7c9d82668c5bf10c47f55cc5f0d03871a6c435ebf48c1bf62899fa375fa": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Nishad Kisan Seva Kendra\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 865,
+  "output_tokens": 60,
+  "seconds": 0.57
+ },
+ "2247505ddf975dc7102a83868198da27e9da9e0c62d37726e44cb7591c81256c": {
+  "text": "{\"intent\": \"other\", \"vendor_in_text\": \"Sunita Devi Khad Bhandar\", \"location\": null, \"items\": []}",
+  "input_tokens": 876,
+  "output_tokens": 32,
+  "seconds": 0.68
+ },
+ "7b5d4194de851e648362af97c51a7af2caaaa0f96c52ce3b2416448208dd60ad": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 1330, \"price_unit\": \"bag\", \"qty\": 80}]}",
+  "input_tokens": 896,
+  "output_tokens": 63,
+  "seconds": 0.63
+ },
+ "168a26d3cb41f81580cbae52cf241426af664bae60c695e61e5354429fa3e163": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Mishra Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200}]}",
+  "input_tokens": 905,
+  "output_tokens": 67,
+  "seconds": 0.57
+ },
+ "2f5ecee812000f15ed517990bf0a0d5a44d6c29a429516eeb97c38877dad31d5": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200}]}",
+  "input_tokens": 874,
+  "output_tokens": 63,
+  "seconds": 0.69
+ },
+ "118bd4f5be17e31ea3530c6ef21588f9be3c5dd396a6eb175e2339b170627496": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Maurya Traders\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200}]}",
+  "input_tokens": 874,
+  "output_tokens": 60,
+  "seconds": 0.62
+ },
+ "2291832353da06cd02f35200c39257bf03115b49209f566cf5ba6be952f16515": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Imran Traders\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 863,
+  "output_tokens": 50,
+  "seconds": 0.51
+ },
+ "6eb279c259e81bedc10697a84f26a6a931c81f4d5447f14f438c1ef5be50be0e": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Rawat Khad Bhandar\",\n  \"location\": \"Hardoi\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1340,\n      \"price_unit\": \"bag\",\n      \"qty\": 150\n    }\n  ]\n}",
+  "input_tokens": 911,
+  "output_tokens": 93,
+  "seconds": 0.65
+ },
+ "79bb493469ff8c532d4da85f5c5b29f0a56888cc187adb16d9f15ef316d37a95": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Tiwari Krishi Seva\", \"location\": \"Raebareli\", \"items\": [{\"product\": \"UREA\", \"price\": 262, \"price_unit\": \"bag\", \"qty\": 600}]}",
+  "input_tokens": 898,
+  "output_tokens": 67,
+  "seconds": 0.71
+ },
+ "dc723e75d9df20fdc7ec83b3568a0a32aa6963fa4d85a32376e1c1c564d6e198": {
+  "text": "{\n  \"intent\": \"buy\",\n  \"vendor_in_text\": \"Pradeep Singh\",\n  \"location\": \"Lucknow\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 40\n    }\n  ]\n}",
+  "input_tokens": 877,
+  "output_tokens": 82,
+  "seconds": 0.63
+ },
+ "fc3e0ac0cca2558e9bc6c2f9765914b1817f07ff90a755a4d62667ff49328583": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 870,
+  "output_tokens": 51,
+  "seconds": 0.79
+ },
+ "e624fbf90fe0fdb5b5b77d24666c7041d91d1147e293d7ca5d1a4a5b774b66be": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Tiwari Krishi Seva\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 874,
+  "output_tokens": 54,
+  "seconds": 0.68
+ },
+ "00759e00beea3f5ad78776a694448c98808e5fc27fa6fe2b2ceb6e226c3160ce": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Rawat Khad Bhandar\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1320,\n      \"price_unit\": \"bag\",\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 881,
+  "output_tokens": 86,
+  "seconds": 0.91
+ },
+ "174233408d82b76aa6c94e7592786cd67b9b35608596436e137486e67dd1be85": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Bajpai Fertilizers\",\n  \"location\": \"Unnao\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1345,\n      \"price_unit\": \"bag\",\n      \"qty\": 75\n    }\n  ]\n}",
+  "input_tokens": 881,
+  "output_tokens": 91,
+  "seconds": 0.65
+ },
+ "34db54846545889237d348b65ad62801b5c74bc3549dbc59f0e9b62d71bfa24f": {
+  "text": "{\n  \"intent\": \"buy\",\n  \"vendor_in_text\": \"Sharma Retail\",\n  \"location\": \"Kanpur\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 500\n    }\n  ]\n}",
+  "input_tokens": 872,
+  "output_tokens": 82,
+  "seconds": 0.92
+ },
+ "5719d458f980d97a8ed51dd5de9137f70a0e961368591408ebf563712e4b7c8f": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 879,
+  "output_tokens": 54,
+  "seconds": 0.64
+ },
+ "23446917d1dbc4533a53e6c9026d2d2d7d39ed67c2ec0107f23d37628b2091bf": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": \"bag\", \"qty\": 300}]}",
+  "input_tokens": 891,
+  "output_tokens": 64,
+  "seconds": 0.79
+ },
+ "7ea33fbe892ab68fba707e8409dc36474aaf6874926a59fc06566a4233f3f1b2": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 60}]}",
+  "input_tokens": 872,
+  "output_tokens": 51,
+  "seconds": 0.59
+ },
+ "0565f408642f1a9f50ae6d486f4efa580d59eff467d1dc9d7c526718793ce32d": {
+  "text": "{\n  \"intent\": \"remove\",\n  \"vendor_in_text\": \"Tiwari Krishi Seva\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 868,
+  "output_tokens": 82,
+  "seconds": 0.95
+ },
+ "255f79c35174630a894d5a0f8d25203e460f59ba5b427e20fd1221801a42b264": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Bajpai Fertilizers\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1355,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 875,
+  "output_tokens": 83,
+  "seconds": 1.1
+ },
+ "f5ca77d5c36b7b006bb191e9134d2480a78e1044c8ccca16053f663e4985e463": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Chauhan Beej Bhandar\",\n  \"location\": \"Sitapur\",\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": 5.8,\n      \"price_unit\": \"kg\",\n      \"qty\": 200\n    }\n  ]\n}",
+  "input_tokens": 893,
+  "output_tokens": 93,
+  "seconds": 0.75
+ },
+ "88020fe29944a95fc6e237954e1db702a6d025292c8d74756826c153ea8e0ee3": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Srivastava Agro\",\n  \"location\": \"Lucknow\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 28,\n      \"price_unit\": \"kg\",\n      \"qty\": 100\n    }\n  ]\n}",
+  "input_tokens": 878,
+  "output_tokens": 88,
+  "seconds": 0.65
+ },
+ "ddc8695c1bc4ec739e22b64a6c7380b6c6f7afc3dd0700168a4fb9e00c319f94": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": 1338, \"price_unit\": null, \"qty\": 120}, {\"product\": \"UREA\", \"price\": 264, \"price_unit\": null, \"qty\": 120}]}",
+  "input_tokens": 901,
+  "output_tokens": 92,
+  "seconds": 0.81
+ },
+ "32e941fa09dd323f3ece7e43a621b3b71b3228e228b25203531e804a45ff8924": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Unnao\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 100}, {\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 50}]}",
+  "input_tokens": 891,
+  "output_tokens": 81,
+  "seconds": 1.16
+ },
+ "79f00c02ea371e9158c5b49ed4e8dbb698748bbd74d8c43e39508b720ccbcf1a": {
+  "text": "{\n  \"intent\": \"buy\",\n  \"vendor_in_text\": \"Pradeep Singh\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 300\n    }\n  ]\n}",
+  "input_tokens": 880,
+  "output_tokens": 84,
+  "seconds": 0.69
+ },
+ "072d0479d9456a54aa27a063c8bed01c9e8afd303233744a45f9da5dbb421df0": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 150}]}",
+  "input_tokens": 886,
+  "output_tokens": 54,
+  "seconds": 0.56
+ },
+ "8eb77bc270e649b0c70e791ccc0001b3ccafa71cc545be4a8d565ac5a4b28aa9": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Srivastava Agro\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 40\n    }\n  ]\n}",
+  "input_tokens": 871,
+  "output_tokens": 80,
+  "seconds": 0.63
+ },
+ "013228a5bf3367ec7852dbb22c1e2c849216a753b1e68d12b2e45d3710e0749b": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Chauhan Beej Bhandar\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": 272, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 880,
+  "output_tokens": 57,
+  "seconds": 0.65
+ },
+ "7093604924a234198f969ce42608826ebbc49abef6c139d829a1fea338666ae1": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Bajpai Fertilizers\", \"location\": null, \"items\": []}",
+  "input_tokens": 855,
+  "output_tokens": 31,
+  "seconds": 0.45
+ },
+ "c4a77d703d6db3720204d7066e431ba594c29b448fcb5efad06a996baa4d0581": {
+  "text": "{\"intent\": \"confirm_no\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": 250}]}",
+  "input_tokens": 885,
+  "output_tokens": 56,
+  "seconds": 0.6
+ },
+ "6f4cede53dc445c9ca589abd9c3fa2458e9bd17f34666dd44a72621fb667898d": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Tiwari Krishi Seva\", \"location\": null, \"items\": []}",
+  "input_tokens": 864,
+  "output_tokens": 34,
+  "seconds": 0.52
+ },
+ "45c900269d13ca895728e3277ef620c285636887d256013c2c85ae173bf0aca7": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 220}]}",
+  "input_tokens": 898,
+  "output_tokens": 63,
+  "seconds": 0.65
+ },
+ "e3e83285364f4b64d3be2c41945312841e9b28dff4f1ee60f93eb75b4fcea74f": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Chauhan Beej Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": \"bag\", \"qty\": 100}]}",
+  "input_tokens": 887,
+  "output_tokens": 64,
+  "seconds": 0.59
+ },
+ "4afe713d23827aca29330635cc710a19a7b40fa8de14a2ca8e065bb2a16d6c45": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Srivastava Agro\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": null}, {\"product\": \"UREA\", \"price\": 268, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 873,
+  "output_tokens": 83,
+  "seconds": 0.59
+ },
+ "da4a55822d4c3e5167fe56caada90fe7343b17e6fb8d64d73089c6cac68dfa94": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"DAP\", \"price\": 1342, \"price_unit\": \"bag\", \"qty\": 90}]}",
+  "input_tokens": 881,
+  "output_tokens": 64,
+  "seconds": 0.64
+ },
+ "285431761724d99d2bdd8422399ef97741636a66d08b6298646439ba670d6f45": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Bajpai Fertilizers\",\n  \"location\": \"Ayodhya\",\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": 266,\n      \"price_unit\": \"bag\",\n      \"qty\": 350\n    }\n  ]\n}",
+  "input_tokens": 893,
+  "output_tokens": 90,
+  "seconds": 0.56
+ },
+ "f28795a6ee281c4d8bfb75df683da1b44109fc17ca07c732de5a84d7ea308173": {
+  "text": "{\n  \"intent\": \"remove\",\n  \"vendor_in_text\": \"Srivastava Agro\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 865,
+  "output_tokens": 78,
+  "seconds": 0.64
+ },
+ "25ed86543c35e1723d99286e5ed89b56fa569b6b7b85b4883142787b57df2f03": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Sharma Retail\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 100}]}",
+  "input_tokens": 871,
+  "output_tokens": 52,
+  "seconds": 0.56
+ },
+ "20371c82a06da6c6f9044ad3b02d5721011afd07cf2f1406b708e94102b78588": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Srivastava Agro\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 1335, \"price_unit\": null, \"qty\": 80}]}",
+  "input_tokens": 889,
+  "output_tokens": 60,
+  "seconds": 0.81
+ },
+ "9b5385b95ef09d89cb235fb99ee29155ed6dfa821a1a8046c51233187b79e310": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Gupta Fertilizers\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1600,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 862,
+  "output_tokens": 85,
+  "seconds": 0.8
+ },
+ "c08903746c318d48998506decf0a6cb65dcad597befb2c238bdb47616043bb9d": {
+  "text": "{\"intent\": \"other\", \"vendor_in_text\": \"Gupta Fertilizers\", \"location\": null, \"items\": []}",
+  "input_tokens": 858,
+  "output_tokens": 29,
+  "seconds": 0.65
+ },
+ "dc58ac9f7f4a931f240ee9c4dfbbd9ec33e0c74e1f413d5752b0bc6febd5f736": {
+  "text": "{\"intent\": \"other\", \"vendor_in_text\": null, \"location\": null, \"items\": []}",
+  "input_tokens": 853,
+  "output_tokens": 25,
+  "seconds": 0.58
+ },
+ "e288f3f523e300b1394dfcc1e4d15e1ed6352724d3b47692a7579d69cfae0d73": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": \"bag\",\n      \"qty\": 200\n    }\n  ]\n}",
+  "input_tokens": 884,
+  "output_tokens": 94,
+  "seconds": 1.09
+ },
+ "6439eea4a9887eabc9c2aec1e34b18b3ceac994481abe81b7d39edc31b51d8df": {
+  "text": "{\n  \"intent\": \"price_check\",\n  \"vendor_in_text\": \"Imran Traders\",\n  \"location\": \"Sitapur\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 867,
+  "output_tokens": 82,
+  "seconds": 0.64
+ },
+ "b801360a08bdea7034874e044f064ccfc3b3fbd9d1fdb0e4a3bc18cf2e0466dd": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Vendor C\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": \"bag\", \"qty\": 500}]}",
+  "input_tokens": 893,
+  "output_tokens": 58,
+  "seconds": 0.66
+ },
+ "8830e71140bcfbbd6ea860d546befc9fa30ae75359712517f92a8479288aa65f": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1300, \"price_unit\": \"bag\", \"qty\": null}]}",
+  "input_tokens": 880,
+  "output_tokens": 57,
+  "seconds": 0.71
+ },
+ "8d35f381b588ce83d4dec7897747629f540bea13f23d8c50b981d879f795d667": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": null, \"items\": []}",
+  "input_tokens": 867,
+  "output_tokens": 30,
+  "seconds": 0.62
+ },
+ "4575eaef6d1a751264a450b99d131544d6e3393bee035716a48ef49c66b1af01": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 27, \"price_unit\": \"kg\", \"qty\": 4000}]}",
+  "input_tokens": 882,
+  "output_tokens": 62,
+  "seconds": 0.66
+ },
+ "f62dc705e04a1408599f4031d7eb34353607dfc45d11ca4137747414576a7f45": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": \"bag\", \"qty\": 150}, {\"product\": \"UREA\", \"price\": 265, \"price_unit\": \"bag\", \"qty\": 150}]}",
+  "input_tokens": 905,
+  "output_tokens": 97,
+  "seconds": 1.15
+ },
+ "7c12389c49cec6062a1fdb5addd4c022659770fe053f3c7b71163ec36dd102e9": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 200}]}",
+  "input_tokens": 885,
+  "output_tokens": 52,
+  "seconds": 0.67
+ },
+ "853e3468ad65440fdbbf56588dc73975e244c9af41cebfc1da36800e8762490d": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Mohan Lal Kisan Store\", \"location\": null, \"items\": []}",
+  "input_tokens": 877,
+  "output_tokens": 32,
+  "seconds": 0.59
+ },
+ "bfe507086bb60b664921c23e35b7dbace6514f4a0cc1be961f2c74db690b5053": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": \"bag\",\n      \"qty\": 200\n    }\n  ]\n}",
+  "input_tokens": 884,
+  "output_tokens": 94,
+  "seconds": 0.8
+ },
+ "62370e12e92d4a152d06b33ce3980057ff70843b01fca70feb112b679528d6e3": {
+  "text": "{\"intent\": \"confirm_no\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": [{\"product\": null, \"price\": 1360, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 876,
+  "output_tokens": 57,
+  "seconds": 0.61
+ },
+ "065f2694866d4b5de184231d306a83933cbe1bed009d480c653e085651640805": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Verma Beej Bhandar\",\n  \"location\": \"Sitapur\",\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 350\n    }\n  ]\n}",
+  "input_tokens": 888,
+  "output_tokens": 86,
+  "seconds": 0.66
+ },
+ "9852dab6d71db9c73d569cdc1f3de2709e9d0206b90f3eac29167ee80b990f23": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": \"bag\", \"qty\": 200}]}",
+  "input_tokens": 884,
+  "output_tokens": 51,
+  "seconds": 0.66
+ },
+ "8a70845de391d40bfc162908a03a3c7d4fd6171140b2cb306330dcbaeb12242e": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": \"bag\", \"qty\": null}]}",
+  "input_tokens": 892,
+  "output_tokens": 57,
+  "seconds": 0.76
+ },
+ "260141e75ae37a96b0766e249a9e0450f6ad373f4addfa8280c9e44a2ef6390c": {
+  "text": "{\n  \"intent\": \"remove\",\n  \"vendor_in_text\": \"vendor a\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null\n    }\n  ]\n}",
+  "input_tokens": 873,
+  "output_tokens": 77,
+  "seconds": 0.66
+ },
+ "a7f23f488c6a67e3f12b67f72cc9d9b31c9eb6a8c69ad85d9ae74eec48f4d2c0": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": \"bag\",\n      \"qty\": 200\n    }\n  ]\n}",
+  "input_tokens": 880,
+  "output_tokens": 94,
+  "seconds": 0.93
+ },
+ "4fad017f338ac8eba75e2098657999b55b16ea196e99bb1235ea29e2dcf911f4": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Imran Traders\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null}]}",
+  "input_tokens": 875,
+  "output_tokens": 52,
+  "seconds": 0.71
+ },
+ "607d58e8dc8e22409d8098cc2344f0ed3a16b74bd8ef981e53b15060ceaf1712": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1040,
+  "output_tokens": 75,
+  "seconds": 1.68
+ },
+ "59aee6b07fcf12ea45abb3b814a166fa3ab62b74a76045b61c5a843e4ad9249c": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": \"bag\", \"qty\": 500, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1044,
+  "output_tokens": 73,
+  "seconds": 0.96
+ },
+ "215c8414c750271dfba2d982c4a4c9264b174532ceeb3251183bf744cecd9aa0": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1016,
+  "output_tokens": 61,
+  "seconds": 0.84
+ },
+ "b5811b10d41bdba3a73210c364ddde4a07b149ac86f60ca8cc789f08bcb65e6a": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1018,
+  "output_tokens": 58,
+  "seconds": 0.97
+ },
+ "637410f6823515d2515a3313683ce49df73bbfa9063f5fe348939624704952f1": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1014,
+  "output_tokens": 57,
+  "seconds": 0.89
+ },
+ "bd0a00d11fc0b1e4c4925a68e68d25e0ccfa34a7b2b202f414fdf06e8dbb82b0": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Shukla Agro Agency\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1340,\n      \"price_unit\": null,\n      \"qty\": 80,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1030,
+  "output_tokens": 97,
+  "seconds": 0.93
+ },
+ "d3b9fc122140e0ae84e3c1565df6e7d862fa40cee3f48984a05d6637734b4b95": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": null,\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1034,
+  "output_tokens": 104,
+  "seconds": 1.01
+ },
+ "aa3643554f678dc284f396ecfe594c63c180b35e1ffc2c5f057ef84d19c231c2": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1014,
+  "output_tokens": 61,
+  "seconds": 0.8
+ },
+ "be4144ee38562014fad08c42f763c57a7576032d8fae2e2f86e34fe1d1eca0c9": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 1330, \"price_unit\": null, \"qty\": 80, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1032,
+  "output_tokens": 71,
+  "seconds": 0.94
+ },
+ "f4ac7b0132fdf09f2c5481b037001421d84b3cd444b7af3a1263549d8e1324bb": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": \"bag\", \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1032,
+  "output_tokens": 72,
+  "seconds": 1.03
+ },
+ "81249e89a218d8b16aa9321bb7caf72a064bccd5408a6a57f94e757fedb29814": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1016,
+  "output_tokens": 56,
+  "seconds": 0.85
+ },
+ "af09118959775399626ca9458b72d026e8b7a7c6d5ecaf738eceafb79dfb0969": {
+  "text": "{\n  \"intent\": \"buy\",\n  \"vendor_in_text\": null,\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 100,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1032,
+  "output_tokens": 92,
+  "seconds": 1.75
+ },
+ "8e3405d2279a8c261dfda1e70fb1272fed2da3e31f4647a1653c08012aa738a6": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1020,
+  "output_tokens": 60,
+  "seconds": 1.14
+ },
+ "9c7a639a541ecc14cd7325e9fd92610ddbe19dffbc90bb46f64226cdbac06bbe": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1360, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1022,
+  "output_tokens": 58,
+  "seconds": 1.22
+ },
+ "50f743a2bc572e3092da280c104beb1791ec652c96b3fdf7bbb1002b59e6f359": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Gupta Fertilizers\", \"location\": \"Unnao\", \"items\": [{\"product\": \"DAP\", \"price\": 1345, \"price_unit\": null, \"qty\": 120, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1034,
+  "output_tokens": 72,
+  "seconds": 1.26
+ },
+ "57cb5e8705e0d8b55575af578901bf984de00fc1c0997f9152fa90df90785da1": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Maurya Traders\", \"location\": \"Raebareli\", \"items\": [{\"product\": \"UREA\", \"price\": 268, \"price_unit\": null, \"qty\": 400, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1034,
+  "output_tokens": 71,
+  "seconds": 1.37
+ },
+ "0438e6809857728d7f319895034c7576d3b67d2045d41221d400a160c023b1c5": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Imran Traders\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 50, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1017,
+  "output_tokens": 63,
+  "seconds": 0.73
+ },
+ "80b5e65da37f75d4891aad33d9245a77ec16f3265f9ff3f9c8fde83d146b7685": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1038,
+  "output_tokens": 74,
+  "seconds": 1.81
+ },
+ "ec3437127b0b1cc391b7ae030a8362a478c0d12f4ec123426109ae4c2f746b6f": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Yadav Krishi Kendra\",\n  \"location\": \"Lucknow\",\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": 265,\n      \"price_unit\": null,\n      \"qty\": 150,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1031,
+  "output_tokens": 102,
+  "seconds": 2.12
+ },
+ "47b8f755b2916e8d9b6f100d38d5f6f6e5d372bc19e7e54f1459509cba3a6a3a": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1028,
+  "output_tokens": 61,
+  "seconds": 1.98
+ },
+ "962edea70da474a2c7b8424f5e5aecc27796bc98300d9dbd96d1d0acd89f8f22": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1015,
+  "output_tokens": 58,
+  "seconds": 1.08
+ },
+ "565edcfa7a0b124875b846d5b55e782b24e4b91d45916cedc933bc1d01ab956b": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1008,
+  "output_tokens": 59,
+  "seconds": 1.14
+ },
+ "b1ab1c496a54e5df65c7be6b4a8ae970c860709216f2a4bebc1b588c1d4a4ce2": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Gupta Fertilizers\", \"location\": \"Unnao\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": null, \"qty\": 90, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1031,
+  "output_tokens": 71,
+  "seconds": 0.92
+ },
+ "a8a0a15302c696682a58d610e379153b60821ec0d21c58c37006cfd71ffda28a": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1032,
+  "output_tokens": 74,
+  "seconds": 1.19
+ },
+ "14e27f67012de3b3de0c71c80869f48f0faf098b629c47239af029e44b62d11c": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Yadav Krishi Kendra\",\n  \"location\": \"Lucknow\",\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": 265,\n      \"price_unit\": null,\n      \"qty\": 150,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1029,
+  "output_tokens": 102,
+  "seconds": 0.96
+ },
+ "f70dc3bb6f7db25e069cbc848dde1b37793fadf4839f34d37cde565b89c39adf": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Sunita Devi Khad Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1020,
+  "output_tokens": 65,
+  "seconds": 1.19
+ },
+ "f4084e326d47e14776f305d5167774d0286302a59f39274c5b82472156053384": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": null, \"qty\": 60, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1030,
+  "output_tokens": 72,
+  "seconds": 1.32
+ },
+ "b42813b7b2dc663eb19bee817abb748691ab33c1eea772abdf6da34596ffd523": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1355, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1026,
+  "output_tokens": 58,
+  "seconds": 0.92
+ },
+ "06ddcce6e31d6c599e27df792cde21878b2c11982fd0311a34272c4740975ed9": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Unnao\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 300, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1020,
+  "output_tokens": 62,
+  "seconds": 0.92
+ },
+ "a3623fbc712df09c953ff1d6a689d59b5c2fd0eb0c6a14e5b06f5bbb0a38367e": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": null,\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    },\n    {\n      \"product\": \"UREA\",\n      \"price\": 270,\n      \"price_unit\": null,\n      \"qty\": 300,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1056,
+  "output_tokens": 158,
+  "seconds": 1.47
+ },
+ "04c0cb1ed421ce95342f9bb97a564851c6948c33207aa3fb00c61ee9c92ad0e9": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 1335, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}, {\"product\": \"UREA\", \"price\": 266, \"price_unit\": null, \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1059,
+  "output_tokens": 110,
+  "seconds": 1.07
+ },
+ "998d30ffbfe632445eb27d5c67c31f67b99ef23e2918997fc596b0c8a008f114": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Hardoi\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}, {\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1028,
+  "output_tokens": 97,
+  "seconds": 1.33
+ },
+ "95ace7899cc4b375c9524ef3df47e9cb831f5c11dbeb9742150f17af923d6b5e": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Saxena Agri Inputs\",\n  \"location\": \"Kanpur\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1340,\n      \"price_unit\": null,\n      \"qty\": 150,\n      \"qty_unit\": \"bag\"\n    },\n    {\n      \"product\": \"UREA\",\n      \"price\": 268,\n      \"price_unit\": null,\n      \"qty\": 150,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1052,
+  "output_tokens": 155,
+  "seconds": 1.45
+ },
+ "45090358ee3b6b285cfaa7e38e251d5dd6d7b648ad7357b6f1bd2c3f2e0db3fa": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Shukla Agro Agency\",\n  \"location\": \"Lucknow\",\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": 265,\n      \"price_unit\": null,\n      \"qty\": 80,\n      \"qty_unit\": \"bag\"\n    },\n    {\n      \"product\": \"DAP\",\n      \"price\": 1330,\n      \"price_unit\": null,\n      \"qty\": 80,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1044,
+  "output_tokens": 154,
+  "seconds": 1.86
+ },
+ "0940db78eb75dcd5b49118ceaa28bd3e3011544faddcc682b39db531c91e1988": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": 27, \"price_unit\": \"kg\", \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1032,
+  "output_tokens": 72,
+  "seconds": 1.48
+ },
+ "c5e798c82b7cade349d6e72ad7486bb672240880ff14b785d08c5b7f1c5e6bd2": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Khan Khad Store\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"UREA\", \"price\": 6, \"price_unit\": \"kg\", \"qty\": 300, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1029,
+  "output_tokens": 69,
+  "seconds": 1.22
+ },
+ "d5f7e2eccbcd81c532af8177aa8b9d64303434ab8d087f9352b7c6495d8ce04c": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Maurya Traders\", \"location\": \"Raebareli\", \"items\": [{\"product\": \"DAP\", \"price\": 26.8, \"price_unit\": \"kg\", \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1037,
+  "output_tokens": 73,
+  "seconds": 1.18
+ },
+ "b5cddf74476b1d87672ecfd2fcb3861274edff88cd16f90c53bed9fb7603abea": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": 6, \"price_unit\": \"kg\", \"qty\": 500, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1032,
+  "output_tokens": 71,
+  "seconds": 0.96
+ },
+ "a14af6f52e1ffffe14e3ac66f4eccce281fbbd2660ad98e4edcc1b824fdd3b9b": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Gupta Fertilizers\", \"location\": \"Unnao\", \"items\": [{\"product\": \"DAP\", \"price\": 27, \"price_unit\": \"kg\", \"qty\": 90, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1040,
+  "output_tokens": 70,
+  "seconds": 1.3
+ },
+ "bc24a14a5957af1853694c4ceea79e00e4dfa7952d19f065e36395184dbf78ba": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"UREA\", \"price\": 5.9, \"price_unit\": \"kg\", \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1030,
+  "output_tokens": 71,
+  "seconds": 1.32
+ },
+ "41dfdf681b25a78239c27d43f00b9231d3f39a7d342fe7c5e2e3307e443bea04": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 120, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1022,
+  "output_tokens": 65,
+  "seconds": 1.87
+ },
+ "51610ddc901f21f4fa5429a2356c596f2d9c971359161597de43e41779932ea6": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Khan Khad Store\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": 275,\n      \"price_unit\": null,\n      \"qty\": null,\n      \"qty_unit\": null\n    }\n  ]\n}",
+  "input_tokens": 1021,
+  "output_tokens": 91,
+  "seconds": 0.92
+ },
+ "e3ac14979f99fded7fac9f5c64411c9984ca5ca84cb05d83be5e57a87899e92d": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1365, \"price_unit\": null, \"qty\": 180, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1029,
+  "output_tokens": 67,
+  "seconds": 4.75
+ },
+ "d31736f927601a259c0fbb232a9f0dc972b30083ef49aec56061272ce2e0442b": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1019,
+  "output_tokens": 56,
+  "seconds": 1.08
+ },
+ "8d896544c24f56021cc6722f91246bc75a180420de6efc7dd5ec325138dc74f1": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Nishad Kisan Seva Kendra\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1023,
+  "output_tokens": 59,
+  "seconds": 1.74
+ },
+ "515dad52430ad167f6898197f5685aeff89f691b1c1d335ea66c84deba7169a9": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1002,
+  "output_tokens": 54,
+  "seconds": 1.61
+ },
+ "b5c9e6bc9dc6a9bce84f0b8899d97e24e722a2d191c9ceaa3d6971d2897138c2": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1021,
+  "output_tokens": 61,
+  "seconds": 1.45
+ },
+ "4ddca58b2aed04559d05babab74bc8caddbffcd8d55f7a994cb674d0e564fd48": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Mohan Lal Kisan Store\", \"location\": \"Ayodhya\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1021,
+  "output_tokens": 66,
+  "seconds": 2.06
+ },
+ "8d91ed94b4237ff359735d937f2b5e7b602d0b8e55ebebf7fd88573173b6c094": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1019,
+  "output_tokens": 62,
+  "seconds": 1.0
+ },
+ "71eba85af6be2a3cb35d0c218c44b0f158ff37c66ec9586055df68987450e5db": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1015,
+  "output_tokens": 58,
+  "seconds": 2.9
+ },
+ "f274f4a0cecee6b59b82034aab79dd72a915076e18b2bf744e62d3762aa5882a": {
+  "text": "{\n  \"intent\": \"price_check\",\n  \"vendor_in_text\": null,\n  \"location\": \"Kanpur\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null,\n      \"qty_unit\": null\n    }\n  ]\n}",
+  "input_tokens": 1009,
+  "output_tokens": 88,
+  "seconds": 0.96
+ },
+ "ecbe107f6ed43e8470e12c65f28ff436ed88b9681e28529fe90b3b02208aca27": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": []}",
+  "input_tokens": 1004,
+  "output_tokens": 33,
+  "seconds": 4.13
+ },
+ "fcae3c3249be8e72a7178185a8cff75f96a551e792cb704565fdd83a2d7634bd": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": []}",
+  "input_tokens": 1006,
+  "output_tokens": 32,
+  "seconds": 1.81
+ },
+ "dad5a3c0f11a6cf56ec53013c37b73f3c7c8a105e1df6a1fb859e402cd8a86fd": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": null, \"location\": null, \"items\": []}",
+  "input_tokens": 1000,
+  "output_tokens": 27,
+  "seconds": 1.67
+ },
+ "a57703d8907bc65e78140124d6f4ef7cb4aab9fa875f45b15692c1a57abca46f": {
+  "text": "{\n  \"intent\": \"confirm_no\",\n  \"vendor_in_text\": null,\n  \"location\": null,\n  \"items\": []\n}",
+  "input_tokens": 1002,
+  "output_tokens": 37,
+  "seconds": 1.92
+ },
+ "769979605794945e96ce9dc01752282ec6d3371b6981aa75e3ffb5b916d703bd": {
+  "text": "{\"intent\": \"confirm_no\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": null, \"price\": 1340, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1028,
+  "output_tokens": 63,
+  "seconds": 1.15
+ },
+ "f5339f7a60fadbff0d2cd9884e8117719565553b62b639d7087e110c7a130b48": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": null, \"items\": []}",
+  "input_tokens": 1005,
+  "output_tokens": 32,
+  "seconds": 1.67
+ },
+ "2e11f51eff19e04c10d566423e8967adeb3c595bf2685b820ffa83e171ae6474": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": \"bag\",\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1032,
+  "output_tokens": 106,
+  "seconds": 1.79
+ },
+ "c704d47372492384cdcd79bfd7f1ff99756e67a660b30c3796ccb2bce4cf0700": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Gupta Fertilizers\", \"location\": \"Unnao\", \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": null, \"qty\": 300, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1030,
+  "output_tokens": 71,
+  "seconds": 1.33
+ },
+ "00a08a194dbaff1f2a47a86f47eb1136c9b6247267b04596f1220f9005a04f37": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Nishad Kisan Seva Kendra\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": null,\n      \"qty\": null,\n      \"qty_unit\": null\n    }\n  ]\n}",
+  "input_tokens": 1013,
+  "output_tokens": 97,
+  "seconds": 1.17
+ },
+ "92ea9f164f5ba476d87bdde5b363ff67552e54c8b32175c37dbe64e5565a141a": {
+  "text": "{\"intent\": \"other\", \"vendor_in_text\": null, \"location\": null, \"items\": []}",
+  "input_tokens": 1024,
+  "output_tokens": 25,
+  "seconds": 0.66
+ },
+ "76bd61656660fdcbd5ceabc8ad663d78efa3928774d0c7466cce1f4c350dda7c": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 1330, \"price_unit\": null, \"qty\": 80, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1044,
+  "output_tokens": 71,
+  "seconds": 1.21
+ },
+ "89c916eca92114664bbeba833816c9605ada98ccc308f8d71f0e55ed5d90d48d": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Mishra Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1053,
+  "output_tokens": 75,
+  "seconds": 1.34
+ },
+ "1ace271f836b941e1502fc3a035ed6d2e4ef539fc09de0d13e02bd8fd7e425a3": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1022,
+  "output_tokens": 71,
+  "seconds": 2.15
+ },
+ "633d3a9631f57793f04409dfa0810314c7dc23272020dfb6595ba5014154a215": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Maurya Traders\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1022,
+  "output_tokens": 68,
+  "seconds": 0.99
+ },
+ "a7be08ef127a196af44eefd0cfeb6f8f45a92e71b17612484c7219cc0a0d4466": {
+  "text": "{\"intent\": \"other\", \"vendor_in_text\": \"Imran Traders\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1011,
+  "output_tokens": 55,
+  "seconds": 1.76
+ },
+ "cdafc81f2ab960124c87a8b46176c382d1772440b3857c9c5cea81d3f1b32664": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1059,
+  "output_tokens": 73,
+  "seconds": 0.99
+ },
+ "7e2044b600e4578f8f848ac2b372bae078cf6a4f04f7fef20f95a3b1b6ef6a7b": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Tiwari Krishi Seva\", \"location\": \"Raebareli\", \"items\": [{\"product\": \"UREA\", \"price\": 262, \"price_unit\": null, \"qty\": 600, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1046,
+  "output_tokens": 75,
+  "seconds": 1.32
+ },
+ "cfd5a17fb890b5c52790fe7e94a29a8d40c34f8e2c504e61880f1af4f351c4f1": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 40, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1025,
+  "output_tokens": 60,
+  "seconds": 1.26
+ },
+ "4a8bcf20438b58d747c735afe604b06c0db20b23455255e1f138822fdfc70761": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1018,
+  "output_tokens": 58,
+  "seconds": 1.45
+ },
+ "452d6b376d7c25c50a7fa3fec64879bdbb2e53486ee2d12dc8ca575d4cc22131": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Tiwari Krishi Seva\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1022,
+  "output_tokens": 59,
+  "seconds": 1.06
+ },
+ "a69d30d312477fa84029eead99e019c24f47b0d799eb9b55482d007e444cb133": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1320, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1029,
+  "output_tokens": 64,
+  "seconds": 2.31
+ },
+ "dd418dbfec14f53f461de9af66fbc50b2936bd6144303d606d1e3039751eed90": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Bajpai Fertilizers\", \"location\": \"Unnao\", \"items\": [{\"product\": \"DAP\", \"price\": 1345, \"price_unit\": \"bag\", \"qty\": 75, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1029,
+  "output_tokens": 72,
+  "seconds": 1.73
+ },
+ "0439d7de6d0e3be229837a5ab6e34898c98ba6a1758ce2134a7b206bc1469148": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 500, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1020,
+  "output_tokens": 61,
+  "seconds": 2.05
+ },
+ "42b3ffde91a1572d7fb4f361536813ac7e7d6288ac825f51a104abe673f0b711": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Barabanki\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1027,
+  "output_tokens": 59,
+  "seconds": 0.83
+ },
+ "31ff04fe56ef004a1c49cf0052374ba7702be129df99e824f68dedc060977109": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": \"bag\", \"qty\": 300, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1039,
+  "output_tokens": 73,
+  "seconds": 1.62
+ },
+ "03d94e347269de72c4e1d822f91daeb367b3a2f4cc031c18c549c266dab0f89c": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 60, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1020,
+  "output_tokens": 60,
+  "seconds": 1.12
+ },
+ "a68a6a9a5f8f24c19c24c3d6a5ff95a70d1029ec16093641932e87eab30c08f8": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1016,
+  "output_tokens": 54,
+  "seconds": 1.01
+ },
+ "7112998339e4d719ebf68608d19be537ccff1272a25c2a78fabd6c20e57d36fe": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Bajpai Fertilizers\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1355, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1023,
+  "output_tokens": 62,
+  "seconds": 1.02
+ },
+ "e3c28d1bd59dc751d1c59676039cc60980f070898adc5826475c76412b88ba32": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Chauhan Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": 5.8, \"price_unit\": \"kg\", \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1041,
+  "output_tokens": 74,
+  "seconds": 1.43
+ },
+ "8bd1f2ec0748593fdfa96f1b27cce1d0a84a7059c0247ff178199935b3ca5a8c": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Srivastava Agro\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 28, \"price_unit\": \"kg\", \"qty\": 100, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1026,
+  "output_tokens": 69,
+  "seconds": 1.4
+ },
+ "eb370edaf3bf4739d1c4b4b69b6ff5f58875cdf979ea790e1d9489b1d7645071": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": 1338, \"price_unit\": null, \"qty\": 120, \"qty_unit\": \"bag\"}, {\"product\": \"UREA\", \"price\": 264, \"price_unit\": null, \"qty\": 120, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1049,
+  "output_tokens": 109,
+  "seconds": 1.41
+ },
+ "adfaaaed9575fda3f93e6b2f16c220c15dc9784cced3ac67f6508fd87249b8c1": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Unnao\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}, {\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 50, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1039,
+  "output_tokens": 98,
+  "seconds": 1.31
+ },
+ "d7313828c3640b16e66971f1227b061a88a5d4c35cab173d7118db3b9a09b4e4": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 300, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1028,
+  "output_tokens": 62,
+  "seconds": 1.52
+ },
+ "3d4010c8145b6f496e3069338b096aec03f80eabccc1f156a3b579360becd060": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1034,
+  "output_tokens": 61,
+  "seconds": 0.9
+ },
+ "c79bb7b25d9e82b166dce7d6d2be1f7950ce098f38e0c3ab3f510fb748048bf7": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Srivastava Agro\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 40,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1019,
+  "output_tokens": 91,
+  "seconds": 0.84
+ },
+ "414eafb5911e71513c22845db7baeab3989806ebdb98913af3b0043354c1f9af": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Chauhan Beej Bhandar\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": 272, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1028,
+  "output_tokens": 64,
+  "seconds": 4.32
+ },
+ "17873edf212312563b655a441f8be695a5bc38e4f99a0398f70cc1f9c18d2797": {
+  "text": "{\n  \"intent\": \"confirm_yes\",\n  \"vendor_in_text\": \"Bajpai Fertilizers\",\n  \"location\": null,\n  \"items\": []\n}",
+  "input_tokens": 1003,
+  "output_tokens": 41,
+  "seconds": 1.49
+ },
+ "64daf29096e138ebf2f2db0603b324796e7825744faec21efce2e4be3033a974": {
+  "text": "{\"intent\": \"confirm_no\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1033,
+  "output_tokens": 65,
+  "seconds": 1.73
+ },
+ "9b52c8759cb97346b33603b2cbd505dd3cc5e775e6d5e708ad29795e0b98fb57": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Tiwari Krishi Seva\", \"location\": null, \"items\": []}",
+  "input_tokens": 1012,
+  "output_tokens": 34,
+  "seconds": 1.2
+ },
+ "06eb536f860345b44123dc07c5cb38c6d40b23abadcb85b06e24923faeb81f44": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Saxena Agri Inputs\",\n  \"location\": \"Kanpur\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": null,\n      \"qty\": 220,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1046,
+  "output_tokens": 102,
+  "seconds": 1.03
+ },
+ "20990b190d99d3e733596b4c7be4e1a68316569ffbab3e562daf7a7b033ad35f": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Chauhan Beej Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": \"bag\", \"qty\": 100, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1035,
+  "output_tokens": 73,
+  "seconds": 2.14
+ },
+ "2b974e3bfb6e251c94d108d2973ec37e751f335a740bd7828e9725192e92402a": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Srivastava Agro\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": null,\n      \"qty\": null,\n      \"qty_unit\": null\n    },\n    {\n      \"product\": \"UREA\",\n      \"price\": 268,\n      \"price_unit\": null,\n      \"qty\": null,\n      \"qty_unit\": null\n    }\n  ]\n}",
+  "input_tokens": 1021,
+  "output_tokens": 142,
+  "seconds": 1.49
+ },
+ "c6a3e57ecf04506a873a7e45354f2afd12d62790dbd248c1da3386005303445d": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"DAP\", \"price\": 1342, \"price_unit\": null, \"qty\": 90, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1029,
+  "output_tokens": 72,
+  "seconds": 0.9
+ },
+ "9570f0c0b9cbd39c43a081fb02e915a7063b41cbf146a81133a841efedbdf24c": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Bajpai Fertilizers\", \"location\": \"Ayodhya\", \"items\": [{\"product\": \"UREA\", \"price\": 266, \"price_unit\": \"bag\", \"qty\": 350, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1041,
+  "output_tokens": 71,
+  "seconds": 1.55
+ },
+ "a75e4aaccd95bd4aaa566add86c06105353a3e5b43a1162e93818290bde9d235": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Srivastava Agro\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1013,
+  "output_tokens": 55,
+  "seconds": 1.64
+ },
+ "9ad56abc06b355a265eff8debb3e886cac8cb089538ff6fff9ef5217edbb0a57": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1019,
+  "output_tokens": 59,
+  "seconds": 1.93
+ },
+ "faaa2857673ef64b97acd5dbba3b3ecd94bcafff647f1fd4f50ee22ff97e133b": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Srivastava Agro\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 1335, \"price_unit\": null, \"qty\": 80, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1037,
+  "output_tokens": 69,
+  "seconds": 1.86
+ },
+ "38664eca0d924542b0a788ac491d5784ffb0dc81aeb249d635b2409bd7908d12": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1032,
+  "output_tokens": 74,
+  "seconds": 1.4
+ },
+ "1d46cb1b0d31c31215e4912eda9501c0c6e7ef386a1a71b9ece2be7d53dc732a": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Imran Traders\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1015,
+  "output_tokens": 61,
+  "seconds": 0.82
+ },
+ "2ffefd9bbbb3d2e5583a1d6c46afa965d8e2a6b8e8ae7850108b6609f169dafc": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Vendor C\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": null, \"qty\": 500, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1041,
+  "output_tokens": 66,
+  "seconds": 0.96
+ },
+ "c87f2d4b1774f0a758a1a51a48ad15c71097a6fba5aa915b9f9f859279eb80b6": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Shukla Agro Agency\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1300,\n      \"price_unit\": \"bag\",\n      \"qty\": null,\n      \"qty_unit\": null\n    }\n  ]\n}",
+  "input_tokens": 1028,
+  "output_tokens": 94,
+  "seconds": 0.7
+ },
+ "111c5adffd5f0749e5527125a1142cf2bf08afb8694afaa125c40df71f4d484c": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1015,
+  "output_tokens": 57,
+  "seconds": 1.02
+ },
+ "3f456e1caefcac971da4524e9b21501b5c2af3245f47de7fee9859b155afb1e3": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 27, \"price_unit\": \"kg\", \"qty\": 4000, \"qty_unit\": \"kg\"}]}",
+  "input_tokens": 1030,
+  "output_tokens": 71,
+  "seconds": 0.93
+ },
+ "1bc9101a5b3a866f741dd775a36768aa52cb26962f21074e1526cd5c6fdd93b5": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1340,\n      \"price_unit\": \"bag\",\n      \"qty\": 150,\n      \"qty_unit\": \"bag\"\n    },\n    {\n      \"product\": \"UREA\",\n      \"price\": 265,\n      \"price_unit\": \"bag\",\n      \"qty\": 150,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1053,
+  "output_tokens": 160,
+  "seconds": 3.66
+ },
+ "e5634f6e51d3cdfbcfe927935eb5cc34efcd99b84fc758c6da7a53d6158268fa": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1033,
+  "output_tokens": 61,
+  "seconds": 1.06
+ },
+ "b531d42d59f13487aaec2d16a3cbbea1330a00705b2f0ab0673541445c1d1c85": {
+  "text": "{\"intent\": \"other\", \"vendor_in_text\": null, \"location\": null, \"items\": []}",
+  "input_tokens": 1025,
+  "output_tokens": 25,
+  "seconds": 1.67
+ },
+ "4b5eb008b746acbfe23c31988af0c9aac5581f3a65532a1b1f53c0c0b6d55657": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": \"bag\",\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1032,
+  "output_tokens": 106,
+  "seconds": 1.54
+ },
+ "9d67310f9f08cda89905aa17f98a575145a164594b23310912d7b29f139f3faa": {
+  "text": "{\"intent\": \"confirm_no\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": [{\"product\": null, \"price\": 1360, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1024,
+  "output_tokens": 64,
+  "seconds": 0.74
+ },
+ "e7f58146fa27ec2123cf66807ae33f195a0eb35c3b9022ca28a012d190e13276": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 350, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1036,
+  "output_tokens": 67,
+  "seconds": 1.45
+ },
+ "e5b350cb209d67bbdc97fedff494c10b65f94cefe61c297c292449d28df0f2ae": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1032,
+  "output_tokens": 59,
+  "seconds": 1.09
+ },
+ "9ff085035800568b956f9d7817df82f4e322089e0e74b9002d2d040a51ae9d8b": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1040,
+  "output_tokens": 63,
+  "seconds": 0.95
+ },
+ "854075fc27a856d792427b0014adadb0fc2e718c43725f664df414c2b615815c": {
+  "text": "{\"intent\": \"other\", \"vendor_in_text\": null, \"location\": null, \"items\": []}",
+  "input_tokens": 1021,
+  "output_tokens": 25,
+  "seconds": 0.99
+ },
+ "82ea49d846c6f01fe773a1c63cfa61fd49261520bda96c236f787f012ef6beba": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1028,
+  "output_tokens": 75,
+  "seconds": 0.79
+ },
+ "428a5b2d1f6f57200934a4d3f51aac755c16022850a0748189993be324f3442e": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1023,
+  "output_tokens": 58,
+  "seconds": 1.24
+ },
+ "bf36503eeb56d4eceed9797ad2d71dd467a42fa1eb675a353ecfa6dcc007174e": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": \"bag\", \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1030,
+  "output_tokens": 75,
+  "seconds": 1.42
+ },
+ "6fade6c5b63d23054264dd9a7c37a0687582a85d58ddbad63307e16b58cba010": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": \"bag\", \"qty\": 500, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1034,
+  "output_tokens": 73,
+  "seconds": 0.95
+ },
+ "966f45b241b62ffd5799e1312b28db0e9a4bfa7d7ab95283706771a9b17c85a3": {
+  "text": "{\n  \"intent\": \"buy\",\n  \"vendor_in_text\": null,\n  \"location\": \"Lucknow\",\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 250,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1006,
+  "output_tokens": 91,
+  "seconds": 0.83
+ },
+ "36d02ae733ccd5c72cc6e588fadce89fef60b8374f5de06fd6ab10f21334eba4": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1008,
+  "output_tokens": 58,
+  "seconds": 1.24
+ },
+ "816457347f7fefa6ea54a4826fe78370254479d1b6752a054d7bf8025f8678be": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1004,
+  "output_tokens": 59,
+  "seconds": 1.82
+ },
+ "757ab7c8738ac1ad66ddff5e749153d90bc0e403f4eb845a5227805c3d9a28cf": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": null, \"qty\": 80, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1020,
+  "output_tokens": 67,
+  "seconds": 0.69
+ },
+ "dffc2fb21113a1b6b79757cdbf735fead0abca3482b04154319636338f3562c2": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": null,\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1024,
+  "output_tokens": 104,
+  "seconds": 1.41
+ },
+ "5c44e0549e2db43399a76e94db2189acccd06cfcc54ca5cef9a6e63d1c1c3a37": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1004,
+  "output_tokens": 61,
+  "seconds": 1.19
+ },
+ "36d0c9a46fa4f076f0cd533c3423c36d5705e0cd8824f309460415f491f3e57f": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 1330, \"price_unit\": null, \"qty\": 80, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1022,
+  "output_tokens": 71,
+  "seconds": 1.75
+ },
+ "bcddf1279ddbb6b349246aa11de51081331918d53119cd9154fb389056238dc8": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1022,
+  "output_tokens": 71,
+  "seconds": 1.18
+ },
+ "bce35119ac4a740b193c99f75a678771c9b5f530041fe5cfa0754dba31aa6ee1": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1006,
+  "output_tokens": 56,
+  "seconds": 1.28
+ },
+ "d385342f100c7ed07ad0fa30ed4363fbdd5bfb27860163ce9d007bd2cb1f8794": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1022,
+  "output_tokens": 62,
+  "seconds": 1.71
+ },
+ "f575620ec2043c9f88a2345ddf8d62ec09b1dcfbfe26554e29b4f5e45fccccdd": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1010,
+  "output_tokens": 60,
+  "seconds": 0.87
+ },
+ "6c22ae9829eae0e952d2c43725f2b7717d8710719f75063f26ae17882cdce9e8": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1360, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1012,
+  "output_tokens": 64,
+  "seconds": 2.47
+ },
+ "7a537bec5f33d7258da49b0989b510e6db0d290de3563e2c7cfc1e09b80f6d12": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Gupta Fertilizers\",\n  \"location\": \"Unnao\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1345,\n      \"price_unit\": null,\n      \"qty\": 120,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1024,
+  "output_tokens": 102,
+  "seconds": 1.75
+ },
+ "0e626ffb47c27e6a4bc44bc18f666b91246283a0f4e2c1d6b225e0bbb00ec70d": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Maurya Traders\", \"location\": \"Raebareli\", \"items\": [{\"product\": \"UREA\", \"price\": 268, \"price_unit\": null, \"qty\": 400, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1024,
+  "output_tokens": 71,
+  "seconds": 0.84
+ },
+ "89b83439ce281fd15c401506e6bee39c815755297fb54bf280b3d2ab340ccb3f": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Hardoi\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 50, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1007,
+  "output_tokens": 60,
+  "seconds": 0.82
+ },
+ "367e460e752045c454861904aed48bf224a633389699aeaab246b70723702523": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1028,
+  "output_tokens": 74,
+  "seconds": 1.28
+ },
+ "e668a1968804a2a09c4c1346c8d7a46238310a75268bbd1a303c465c2266facf": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1021,
+  "output_tokens": 71,
+  "seconds": 2.33
+ },
+ "1cac19dd2ec42bff7b445c519a4d229135204f99512edac8efb64965656056ac": {
+  "text": "{\n  \"intent\": \"buy\",\n  \"vendor_in_text\": \"Sunita Devi Khad Bhandar\",\n  \"location\": \"Sitapur\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 100,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1018,
+  "output_tokens": 98,
+  "seconds": 1.12
+ },
+ "55d2bdb0538ff3faaefbdc78d633513ac1c5ad234ba0961b60a6353c912a3597": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1005,
+  "output_tokens": 58,
+  "seconds": 1.92
+ },
+ "7a6ee8f83bb8438b5702364da588e7c822fcecaed6f2d7aa6ec428f39075a7fc": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 998,
+  "output_tokens": 59,
+  "seconds": 0.79
+ },
+ "26236baa63ca39da770216e26be050bbc91c36c2757c63c08ab300abc9144168": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Gupta Fertilizers\",\n  \"location\": \"Unnao\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1340,\n      \"price_unit\": null,\n      \"qty\": 90,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1021,
+  "output_tokens": 102,
+  "seconds": 1.52
+ },
+ "08fe05512923319019a23167f309bacb231e6ec23e57725c88089c1793b22153": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1022,
+  "output_tokens": 74,
+  "seconds": 0.76
+ },
+ "df4ac5ff1d750dbd3435edff31aa1d050f0b4aa93ed5e89c4bacd79b3a92f82c": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1019,
+  "output_tokens": 71,
+  "seconds": 1.05
+ },
+ "ac9cc405f930d6c3128cee71e6758fab5c9919b3cff1465670c6345c750e082d": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1010,
+  "output_tokens": 58,
+  "seconds": 0.82
+ },
+ "a35381ecbe015afab228bf4aa8802f2e72f18bd7a4090953ee003a51df15770f": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": null, \"qty\": 60, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1020,
+  "output_tokens": 72,
+  "seconds": 0.71
+ },
+ "975ef7accdc9ebbe4bc67e53516aeb7a54de695f5707a6ca36eb2f468e59f20b": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Gupta Fertilizers\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1355,\n      \"price_unit\": null,\n      \"qty\": null,\n      \"qty_unit\": null\n    }\n  ]\n}",
+  "input_tokens": 1016,
+  "output_tokens": 92,
+  "seconds": 0.92
+ },
+ "7fcc882a88062841ca140f40f909b5042161ffa934f81b89fc743283adc7221f": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Deepak Rawat\", \"location\": \"Unnao\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 300, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1010,
+  "output_tokens": 66,
+  "seconds": 0.65
+ },
+ "9718fe1f8c55bdcef8211c400adec7a2485c70af9c33fd9d916469d7caf0faba": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": null,\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    },\n    {\n      \"product\": \"UREA\",\n      \"price\": 270,\n      \"price_unit\": null,\n      \"qty\": 300,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1046,
+  "output_tokens": 158,
+  "seconds": 1.27
+ },
+ "75754aedd74d652c49d299c5cae8bbf87e244a92c966629e53e74034e469c0ad": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Yadav Krishi Kendra\",\n  \"location\": \"Lucknow\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1335,\n      \"price_unit\": null,\n      \"qty\": 100,\n      \"qty_unit\": \"bag\"\n    },\n    {\n      \"product\": \"UREA\",\n      \"price\": 266,\n      \"price_unit\": null,\n      \"qty\": 250,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1049,
+  "output_tokens": 156,
+  "seconds": 0.91
+ },
+ "5a3c822b6dbe34a55e7e7a45573e523494b6b4b5d0f29dd5580d747af4884e14": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Hardoi\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}, {\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1018,
+  "output_tokens": 97,
+  "seconds": 1.16
+ },
+ "410027045832b89ffd83ad2c8743857c713696df915999fdca80e256001851f6": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}, {\"product\": \"UREA\", \"price\": 268, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1042,
+  "output_tokens": 109,
+  "seconds": 1.08
+ },
+ "87eef5443dc9060854262bc0ce53f0c644a4c29babc20aec93545194f4e46f34": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": 265, \"price_unit\": null, \"qty\": 80, \"qty_unit\": \"bag\"}, {\"product\": \"DAP\", \"price\": 1330, \"price_unit\": null, \"qty\": 80, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1034,
+  "output_tokens": 108,
+  "seconds": 0.82
+ },
+ "a40460c93f312b8ff5adbd57d30658e9f9f5c44cb4856450cce2286340c33597": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": 27, \"price_unit\": \"kg\", \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1022,
+  "output_tokens": 72,
+  "seconds": 0.68
+ },
+ "4f6e4c1593187305ce279c61425bdf76b502afb3638af64519643e7f6b1dffeb": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Khan Khad Store\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"UREA\", \"price\": 6, \"price_unit\": \"kg\", \"qty\": 300, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1019,
+  "output_tokens": 69,
+  "seconds": 0.69
+ },
+ "a64514c7fb3be6a2935f6cc995f5f9a1cf36c3ff3279f1a9c7eb5abe261c1bf6": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Maurya Traders\",\n  \"location\": \"Raebareli\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 26.8,\n      \"price_unit\": \"kg\",\n      \"qty\": 150,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1027,
+  "output_tokens": 103,
+  "seconds": 0.72
+ },
+ "3cde665a0c9c13e08ed6c40898d4917fcb8c559a6424b56af0d1e9eee9e7409b": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": 6, \"price_unit\": \"kg\", \"qty\": 500, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1022,
+  "output_tokens": 71,
+  "seconds": 1.32
+ },
+ "2e725291f5678e721fa5f4ffefd56f3c146d1a6082c6033060540b2a0a955f82": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Gupta Fertilizers\",\n  \"location\": \"Unnao\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 27,\n      \"price_unit\": \"kg\",\n      \"qty\": 90,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1030,
+  "output_tokens": 100,
+  "seconds": 0.77
+ },
+ "6048790b737f109a170763e7f25bdfaf1401febd7fe6e68c03b2c5f67887cc74": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"UREA\", \"price\": 5.9, \"price_unit\": \"kg\", \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1020,
+  "output_tokens": 71,
+  "seconds": 1.58
+ },
+ "b5cbd1b319c4fa3c7280e82f09114706d59db1e5e47950b764d10aa2872c0595": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 120, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1012,
+  "output_tokens": 65,
+  "seconds": 1.86
+ },
+ "d9f4a3387853ba924472293a501408f78b7a3a2069395c76cc4857981fbdd0f1": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Khan Khad Store\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": 275, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1011,
+  "output_tokens": 61,
+  "seconds": 1.49
+ },
+ "9842d9f4467021cd794a5cbc0297b0442a6efa7d6e13d789db890d9f1dcb58aa": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Saxena Agri Inputs\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1365,\n      \"price_unit\": null,\n      \"qty\": 180,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1019,
+  "output_tokens": 97,
+  "seconds": 1.02
+ },
+ "7b55986b9db080524b754308170d83ba0750c98e22598cf5f74a6a46825b7c93": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1009,
+  "output_tokens": 58,
+  "seconds": 0.7
+ },
+ "e65fd6b49b2761d59f4a2a9aeccc9155ede20896a9b635c24b53e03870d82729": {
+  "text": "{\n  \"intent\": \"remove\",\n  \"vendor_in_text\": \"Nishad Kisan Seva Kendra\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null,\n      \"qty_unit\": null\n    }\n  ]\n}",
+  "input_tokens": 1013,
+  "output_tokens": 91,
+  "seconds": 0.82
+ },
+ "27f3179c0c7b8daba06582dd3f3052e53032a301c21323df2a44743ab2771be4": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Maurya Traders\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 992,
+  "output_tokens": 57,
+  "seconds": 1.27
+ },
+ "c983ded164dc8b92b32641bb6b10bd67f17e3498abdf5b438d6d577169154af9": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1011,
+  "output_tokens": 61,
+  "seconds": 0.75
+ },
+ "00f8afc1c44efce757e625c799e0cd03033dea76d76584c7088f00ee90f450aa": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Mohan Lal Kisan Store\", \"location\": \"Ayodhya\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1011,
+  "output_tokens": 66,
+  "seconds": 0.59
+ },
+ "23ef1a9fc1ea9fa7d2824b40acb9ff97b7beb01c3c4b39457f995cea0af8f6da": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 250, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1009,
+  "output_tokens": 62,
+  "seconds": 0.73
+ },
+ "6b8307cbae6f4ec95dfe9fe08d6053ffa9526c94d978faaea7b432997d194d45": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1005,
+  "output_tokens": 58,
+  "seconds": 0.7
+ },
+ "a124922ec37b0afaa7d46e50339a267ddf30ece23372e4dcacbf342745fef11b": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 999,
+  "output_tokens": 58,
+  "seconds": 1.32
+ },
+ "a15072a920cea2269f2bff790d2f2bbfdb04cad77e829e832b80323c2e0cc5ce": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": null, \"location\": null, \"items\": []}",
+  "input_tokens": 994,
+  "output_tokens": 27,
+  "seconds": 0.89
+ },
+ "b03b5f678f39e666dc65bbb51ca7fb0bdae5d2ba8fd432d709c6af6ab609ead4": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": []}",
+  "input_tokens": 996,
+  "output_tokens": 32,
+  "seconds": 0.91
+ },
+ "026908f0294593e1f8e8390dfc1911754126711b1fed84386e37ae73bb823cdc": {
+  "text": "{\n  \"intent\": \"confirm_yes\",\n  \"vendor_in_text\": null,\n  \"location\": null,\n  \"items\": []\n}",
+  "input_tokens": 990,
+  "output_tokens": 37,
+  "seconds": 0.73
+ },
+ "3b4517f2c5f62f3bece3e1f22f679189accf8687794cfbd9df14b7cdb161ce5f": {
+  "text": "{\"intent\": \"confirm_no\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": null, \"items\": []}",
+  "input_tokens": 992,
+  "output_tokens": 33,
+  "seconds": 1.03
+ },
+ "485f0b5de9910590ccb7e417fc7265c2c7348ceef570b3a94546784d16a4f4e5": {
+  "text": "{\"intent\": \"confirm_no\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": null, \"items\": [{\"product\": null, \"price\": 1340, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1018,
+  "output_tokens": 63,
+  "seconds": 0.92
+ },
+ "405e0225f008ad3f9f4ebe366a4b0c1a03ba43c2a3a9e65781bbc3854ea6cd76": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": null, \"items\": []}",
+  "input_tokens": 995,
+  "output_tokens": 32,
+  "seconds": 0.52
+ },
+ "2b95ea0e807527c2e0fe0742085042f09caf6260a2adfdd400dd383a86f87acf": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": \"bag\",\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1022,
+  "output_tokens": 106,
+  "seconds": 1.22
+ },
+ "ff7b82d53b3a89d704d6d785a0cde459cd7eca4498ddd08d2e302336c677a4a8": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Gupta Fertilizers\",\n  \"location\": \"Unnao\",\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": 270,\n      \"price_unit\": null,\n      \"qty\": 300,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1020,
+  "output_tokens": 102,
+  "seconds": 1.16
+ },
+ "64250d17d6e5ea005fea4aa6fc7239597576a3b4c9d115f14755f815a78ef0e7": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Nishad Kisan Seva Kendra\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1003,
+  "output_tokens": 67,
+  "seconds": 1.01
+ },
+ "8a168f6401cf21eb71b5a1d73e338148c96b5e2d45b3cebf49ca20c0ea074c61": {
+  "text": "{\"intent\": \"other\", \"vendor_in_text\": null, \"location\": null, \"items\": []}",
+  "input_tokens": 1014,
+  "output_tokens": 25,
+  "seconds": 1.11
+ },
+ "80684af75ac05820c795a7226c4914bfe517db8830424d6b9fa2d549a2a1dad4": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Shukla Agro Agency\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 1330, \"price_unit\": \"bag\", \"qty\": 80, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1034,
+  "output_tokens": 72,
+  "seconds": 0.69
+ },
+ "782e1097772c5457eea2e68cf0e95f4c6d68898680469276bc92c13fac02cb47": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Mishra Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": \"bag\",\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1043,
+  "output_tokens": 106,
+  "seconds": 0.73
+ },
+ "f79cf895ea5655179330b0590ab5b87e9b8a643b28fc2661d806802e8651d989": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1012,
+  "output_tokens": 71,
+  "seconds": 0.99
+ },
+ "ba3e8079d309f8ef96c42fdcafc06d68dd935982497c7f8eba3de586c13838c2": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Maurya Traders\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1012,
+  "output_tokens": 68,
+  "seconds": 0.97
+ },
+ "d868158f7c47a7c89d9ffec8c1ed60652dcc0b5012d7ebbc8f4b255cbf9dffa5": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Imran Traders\", \"location\": null, \"items\": [{\"product\": null, \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1001,
+  "output_tokens": 57,
+  "seconds": 0.74
+ },
+ "4b5e9e0be5d87f415af404ea91ee0b33735559547c8206fbebf252eb225c53d3": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1049,
+  "output_tokens": 73,
+  "seconds": 0.65
+ },
+ "1217cc58c8a6dd399c1cb4be6ec0efe87a25cd0fa53ce6c9c76a1246bbd72dc2": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Tiwari Krishi Seva\", \"location\": \"Raebareli\", \"items\": [{\"product\": \"UREA\", \"price\": 262, \"price_unit\": null, \"qty\": 600, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1036,
+  "output_tokens": 75,
+  "seconds": 0.63
+ },
+ "bea46014e1e22ddf4bcd08be22126543c8fe746bfb432299e2463be20ac44b1a": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 40, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1015,
+  "output_tokens": 60,
+  "seconds": 1.16
+ },
+ "da208911249f854ead4ecec75559eaa6a6cec13068b4ca1a5bef8ac82714e172": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": null, \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1008,
+  "output_tokens": 58,
+  "seconds": 0.6
+ },
+ "40cb408fbf153f866ed6cf185866b17a26d8c3112fbab092f8e1bb10fd161e50": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Tiwari Krishi Seva\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1012,
+  "output_tokens": 61,
+  "seconds": 0.96
+ },
+ "3c8becdcd4f1a3050e97a9b3c6cd070a9a4886d3458096986b89a31121f33d6d": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1320, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1019,
+  "output_tokens": 64,
+  "seconds": 0.56
+ },
+ "f41d6bda90b3a5c4f22628caba4e229a72c064972822021b954c533446539fab": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Bajpai Fertilizers\", \"location\": \"Unnao\", \"items\": [{\"product\": \"DAP\", \"price\": 1345, \"price_unit\": \"bag\", \"qty\": 75, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1019,
+  "output_tokens": 72,
+  "seconds": 1.04
+ },
+ "681b0fd5022d80466d0aa8133880d02600ae480daba01be591222c18c8c9b120": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 500, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1010,
+  "output_tokens": 63,
+  "seconds": 0.66
+ },
+ "da64267982ad138bb347147835ed15af575214624ff298f812a60a363321b06e": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1017,
+  "output_tokens": 61,
+  "seconds": 0.93
+ },
+ "111167f4d6dab5f5de99d470cfd0bded7c33345c93c3ade03f7f5440ce417f37": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Rawat Khad Bhandar\", \"location\": \"Hardoi\", \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": \"bag\", \"qty\": 300, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1029,
+  "output_tokens": 73,
+  "seconds": 0.6
+ },
+ "a8054603e88f5369104ae6a0268fc2ae25115f932856159639c7d872a192b597": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 60, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1010,
+  "output_tokens": 60,
+  "seconds": 0.85
+ },
+ "1522f63ba2001c66b5f1129c125c4df6186f8c9120e8cb3c650ad655d5fdacb5": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Tiwari Krishi Seva\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1006,
+  "output_tokens": 61,
+  "seconds": 0.91
+ },
+ "2b0d7f7bc44a1cfad5ebd5ea8c1b348d6d33aea1a63386f7349680e9cf1f089d": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Bajpai Fertilizers\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1355, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1013,
+  "output_tokens": 62,
+  "seconds": 1.37
+ },
+ "20470fe4450d816f865bede94950ab807bdf3bea4e8b220f7fab77198c4eca30": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Chauhan Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": 5.8, \"price_unit\": \"kg\", \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1031,
+  "output_tokens": 74,
+  "seconds": 1.01
+ },
+ "d6c6bb93812f03a55ff1a6d4db1f6efeed58e15cf553b2a974b1d65f52b44d90": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Srivastava Agro\",\n  \"location\": \"Lucknow\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 28,\n      \"price_unit\": \"kg\",\n      \"qty\": 100,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1016,
+  "output_tokens": 99,
+  "seconds": 1.41
+ },
+ "a2b5947750c4d4bd4c834ed37dd88c0448f4923a1405122afa48edb52bc5ce62": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": 1338, \"price_unit\": null, \"qty\": 120, \"qty_unit\": \"bag\"}, {\"product\": \"UREA\", \"price\": 264, \"price_unit\": null, \"qty\": 120, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1039,
+  "output_tokens": 109,
+  "seconds": 1.5
+ },
+ "cc55ff3c65e8b855149395ef95555813634a9e4d228e05199fe52a867dce4b0b": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Unnao\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}, {\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 50, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1029,
+  "output_tokens": 98,
+  "seconds": 0.71
+ },
+ "a162bc8c88bbb2b12b16a1fe196e1190d021b3ec1fc701327fca25724bca900a": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 300, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1018,
+  "output_tokens": 62,
+  "seconds": 1.02
+ },
+ "4f09f374b08f4ae6eb3fac868b9ec82c14ef271b876ca825cc71a050fa63ff96": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1024,
+  "output_tokens": 63,
+  "seconds": 0.72
+ },
+ "6248284c33a5af9d5468b31dfd66a01a3299bf1257c82ca0fe1f0f840544da79": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Srivastava Agro\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 40,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1009,
+  "output_tokens": 91,
+  "seconds": 0.95
+ },
+ "80db64c6d3fd637ed380105dca452ec74fe51d9078992f6f2cf2d43dbdaa5528": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Chauhan Beej Bhandar\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": 272,\n      \"price_unit\": null,\n      \"qty\": null,\n      \"qty_unit\": null\n    }\n  ]\n}",
+  "input_tokens": 1018,
+  "output_tokens": 94,
+  "seconds": 0.62
+ },
+ "27226b92461a255995ba2bd080684a6f29b01fb8b821070d353f3195ae7cfa7f": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Bajpai Fertilizers\", \"location\": null, \"items\": []}",
+  "input_tokens": 993,
+  "output_tokens": 31,
+  "seconds": 0.74
+ },
+ "0f20f15673602413013afe11e01470a2464d4b9f51880da6b903b30d00c81240": {
+  "text": "{\n  \"intent\": \"confirm_no\",\n  \"vendor_in_text\": \"Rawat Khad Bhandar\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": null,\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 250,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1023,
+  "output_tokens": 95,
+  "seconds": 1.22
+ },
+ "a1ade9247f36dd3a729ae7c9950bf8a4d97fc2499b16cef7ac69fa08baa6efe8": {
+  "text": "{\"intent\": \"confirm_yes\", \"vendor_in_text\": \"Tiwari Krishi Seva\", \"location\": null, \"items\": []}",
+  "input_tokens": 1002,
+  "output_tokens": 34,
+  "seconds": 0.59
+ },
+ "3fc5a2ccd5de9f1b9e764c867a879fb8e3b819b424a75032e319ff0eb0d647b3": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Kanpur\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": 220, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1036,
+  "output_tokens": 71,
+  "seconds": 1.12
+ },
+ "39f4f327a7eee6a2f4d0ed4796178ed25dd910bcc5fec7cbceb0861e7a4464c3": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Chauhan Beej Bhandar\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1025,
+  "output_tokens": 72,
+  "seconds": 1.1
+ },
+ "d3d0de1b3cd74a09087e90b4fbd4bc389c08c1736edeb4051c12742d77c5a863": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Srivastava Agro\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}, {\"product\": \"UREA\", \"price\": 268, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1011,
+  "output_tokens": 97,
+  "seconds": 1.04
+ },
+ "ba8988c909253b92fce0d96e90d5886b03662e7b587eaa3d2024928fcda264b0": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Rawat Khad Bhandar\",\n  \"location\": \"Hardoi\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1342,\n      \"price_unit\": null,\n      \"qty\": 90,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1019,
+  "output_tokens": 102,
+  "seconds": 0.86
+ },
+ "5e92e848cd65b222c60b42153fbf823e213dfa58e38ec137a344335d1a87c91c": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Bajpai Fertilizers\",\n  \"location\": \"Ayodhya\",\n  \"items\": [\n    {\n      \"product\": \"UREA\",\n      \"price\": 266,\n      \"price_unit\": \"bag\",\n      \"qty\": 350,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1031,
+  "output_tokens": 102,
+  "seconds": 0.63
+ },
+ "c6c261b7ad7881fe76c5606cb5b851d92994428f221c3ed29ab458a3de34d029": {
+  "text": "{\n  \"intent\": \"remove\",\n  \"vendor_in_text\": \"Srivastava Agro\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": null,\n      \"qty_unit\": null\n    }\n  ]\n}",
+  "input_tokens": 1003,
+  "output_tokens": 87,
+  "seconds": 1.14
+ },
+ "cac15fac98382187e7b4590c065e00d98e6be57e947ce2f1d63d5a27e8619bd5": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": \"Sharma Retail\", \"location\": null, \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 100, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1009,
+  "output_tokens": 61,
+  "seconds": 1.13
+ },
+ "20e706a872b7dbb9f4d2a5386bd161b08fb394190cec2d57a201ca53c8814120": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Srivastava Agro\",\n  \"location\": \"Lucknow\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1335,\n      \"price_unit\": null,\n      \"qty\": 80,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1027,
+  "output_tokens": 99,
+  "seconds": 0.99
+ },
+ "c3db0b9385adcc974254b517c6fab3cab645c572f4dec25eccdc922ccc83045b": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1350, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1022,
+  "output_tokens": 74,
+  "seconds": 0.98
+ },
+ "d960f212cc23033c1364d087c2981e2eb2ba62f4a443968ec22d25d16918cc36": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Imran Traders\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1005,
+  "output_tokens": 61,
+  "seconds": 1.0
+ },
+ "ac9ae35e8f8c1f1a6b6128cf3c81fbc1df2e4b8ab41c89a3dd87e9f794b5c60a": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Vendor C\", \"location\": null, \"items\": [{\"product\": \"UREA\", \"price\": 270, \"price_unit\": null, \"qty\": 500, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1031,
+  "output_tokens": 66,
+  "seconds": 0.77
+ },
+ "7e5883bcd3b04dcb914e75a1cf2393db52ba539c171b107e7a16aec19016a659": {
+  "text": "{\n  \"intent\": \"update\",\n  \"vendor_in_text\": \"Shukla Agro Agency\",\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1300,\n      \"price_unit\": null,\n      \"qty\": null,\n      \"qty_unit\": null\n    }\n  ]\n}",
+  "input_tokens": 1018,
+  "output_tokens": 93,
+  "seconds": 1.12
+ },
+ "01acf967433b650fc33bc63a92d9bdaba8c8815cc291ff01b687dd1bd9be5081": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Yadav Krishi Kendra\", \"location\": null, \"items\": []}",
+  "input_tokens": 1005,
+  "output_tokens": 30,
+  "seconds": 1.12
+ },
+ "282fee330cf990c54d7759a79c7e594d9adeb54cdd53a39b242a6414367696a9": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Saxena Agri Inputs\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": 27, \"price_unit\": \"kg\", \"qty\": 4000, \"qty_unit\": \"kg\"}]}",
+  "input_tokens": 1020,
+  "output_tokens": 71,
+  "seconds": 0.72
+ },
+ "09817dff373eca42fc43da15945f3b9ac51d408b1c848033bf73d3fee1ca6eeb": {
+  "text": "{\"intent\": \"new_listing\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": \"Barabanki\", \"items\": [{\"product\": \"DAP\", \"price\": 1340, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}, {\"product\": \"UREA\", \"price\": 265, \"price_unit\": null, \"qty\": 150, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1043,
+  "output_tokens": 112,
+  "seconds": 1.1
+ },
+ "42f14e72f483f0347663338a3702f74a07d0261ccf42c4885d77a519a2632288": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Lucknow\", \"items\": [{\"product\": \"DAP\", \"price\": null, \"price_unit\": null, \"qty\": 200, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1023,
+  "output_tokens": 61,
+  "seconds": 0.75
+ },
+ "82165c505176c89863d1034452ce9706d1d36d36b80a56c2d92d91be253513f8": {
+  "text": "{\n  \"intent\": \"other\",\n  \"vendor_in_text\": null,\n  \"location\": null,\n  \"items\": []\n}",
+  "input_tokens": 1015,
+  "output_tokens": 35,
+  "seconds": 0.79
+ },
+ "85784552d57e4857c400e41be2a8c85f916dcd23d1b750f77962a641e78675ad": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": null,\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1022,
+  "output_tokens": 104,
+  "seconds": 1.53
+ },
+ "4882464ce2374eda22bfb603a781eb0fd85d484d0efbe5e0ef698c69d261011b": {
+  "text": "{\"intent\": \"confirm_no\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": [{\"product\": null, \"price\": 1360, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1014,
+  "output_tokens": 64,
+  "seconds": 0.89
+ },
+ "7b920e47a441678b575da0c24858fe5d1a322434a4507fa965a47e2b3f3eaa94": {
+  "text": "{\"intent\": \"update\", \"vendor_in_text\": \"Verma Beej Bhandar\", \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": 350, \"qty_unit\": \"bag\"}]}",
+  "input_tokens": 1026,
+  "output_tokens": 67,
+  "seconds": 0.75
+ },
+ "56cbf80ba5355e979d0207aab33f2088b2d28524603548974003f34ed047f747": {
+  "text": "{\n  \"intent\": \"buy\",\n  \"vendor_in_text\": null,\n  \"location\": null,\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": null,\n      \"price_unit\": null,\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1022,
+  "output_tokens": 89,
+  "seconds": 1.66
+ },
+ "e59a0eeb1f2c0ab976bea7ae5e8dee4677f303be597089940e3c197bc1f2cc00": {
+  "text": "{\"intent\": \"price_check\", \"vendor_in_text\": \"Sharma Retail\", \"location\": \"Lucknow\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1030,
+  "output_tokens": 60,
+  "seconds": 1.33
+ },
+ "cd74ac2405042e6a7a9d8ed22824c3521d6a20370d3129d3416117089c46fd38": {
+  "text": "{\"intent\": \"other\", \"vendor_in_text\": null, \"location\": null, \"items\": []}",
+  "input_tokens": 1011,
+  "output_tokens": 25,
+  "seconds": 1.33
+ },
+ "87fe815cd1dcb8957053c484fce4f99fbc920a005ab9624b6b6a386b5b80df05": {
+  "text": "{\n  \"intent\": \"new_listing\",\n  \"vendor_in_text\": \"Ramesh Khad Bhandar\",\n  \"location\": \"Barabanki\",\n  \"items\": [\n    {\n      \"product\": \"DAP\",\n      \"price\": 1350,\n      \"price_unit\": \"bag\",\n      \"qty\": 200,\n      \"qty_unit\": \"bag\"\n    }\n  ]\n}",
+  "input_tokens": 1018,
+  "output_tokens": 106,
+  "seconds": 1.08
+ },
+ "3f8c51a0b411715eb2f7062c3b06bdca9d1d87fe68aea65cd9d7e31dc2b90113": {
+  "text": "{\"intent\": \"buy\", \"vendor_in_text\": null, \"location\": \"Sitapur\", \"items\": [{\"product\": \"UREA\", \"price\": null, \"price_unit\": null, \"qty\": null, \"qty_unit\": null}]}",
+  "input_tokens": 1013,
+  "output_tokens": 56,
+  "seconds": 1.03
+ },
+ "fc30e789cfae2631314a4234f3496306e2748154ca26de5b37cd41cd612b0040": {
+  "text": "{\"intent\": \"remove\", \"vendor_in_text\": \"Ramesh Khad Bhandar\", \"location\": null, \"items\": []}",
+  "input_tokens": 998,
+  "output_tokens": 31,
+  "seconds": 0.89
+ }
+}

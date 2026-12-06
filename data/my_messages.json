@@ -1,0 +1,108 @@
+[
+  {"id": 201, "category": "user_written", "lang": "hinglish", "sender": "Ramesh Khad Bhandar",
+   "text": "DAP 1350 me 200 bag hai Barabanki",
+   "intent": "new_listing", "vendor": "Ramesh Khad Bhandar", "location": "Barabanki",
+   "items": [{"product": "DAP", "price": 1350, "qty": 200}],
+   "notes": "New listing: vendor has DAP at Rs 1350/bag, 200 bags, in Barabanki"},
+
+  {"id": 202, "category": "user_written", "lang": "hinglish", "sender": "Anil Kumar",
+   "text": "urea 250 bag chahiye Lucknow",
+   "intent": "buy", "vendor": null, "location": "Lucknow",
+   "items": [{"product": "UREA", "price": null, "qty": 250}],
+   "notes": "Buy request: buyer wants 250 bags urea, Lucknow"},
+
+  {"id": 203, "category": "user_written", "lang": "hinglish", "sender": "Imran Traders",
+   "text": "dhap ka rate kya hai sitapur me",
+   "intent": "price_check", "vendor": null, "location": "Sitapur",
+   "items": [{"product": "DAP", "price": null, "qty": null}],
+   "notes": "'dhap' = DAP, misspelled: price check for DAP in Sitapur"},
+
+  {"id": 204, "category": "user_written", "lang": "hinglish", "sender": "Vendor C",
+   "text": "Vendor C yaha se Urea 45kg 270rs available h 500 bag",
+   "intent": "new_listing", "vendor": "Vendor C", "location": null,
+   "items": [{"product": "UREA", "price": 270, "qty": 500}],
+   "notes": "New listing: Urea, Rs 270, 500 bags; location implied as sender's own (not in the message, so null)"},
+
+  {"id": 205, "category": "user_written", "lang": "hinglish", "sender": "Shukla Agro Agency",
+   "text": "bhai dap rate km kr do 1300 kr diya h maine",
+   "intent": "update", "vendor": "Shukla Agro Agency", "location": null,
+   "items": [{"product": "DAP", "price": 1300, "qty": null}],
+   "notes": "Update: vendor lowering their earlier DAP listing to Rs 1300"},
+
+  {"id": 206, "category": "user_written", "lang": "hinglish", "sender": "Yadav Krishi Kendra",
+   "text": "meri listing hata do ab stock nhi h",
+   "intent": "remove", "vendor": "Yadav Krishi Kendra", "location": null,
+   "items": [{"product": null, "price": null, "qty": null}],
+   "notes": "Remove: vendor wants their listing taken down, out of stock. No product named"},
+
+  {"id": 207, "category": "user_written", "lang": "en", "sender": "Saxena Agri Inputs",
+   "text": "DAP available 27/kg Lucknow qty 4000kg",
+   "intent": "new_listing", "vendor": "Saxena Agri Inputs", "location": "Lucknow",
+   "items": [{"product": "DAP", "price": 1350, "qty": 80}],
+   "notes": "Price per kg (27 x 50 = 1350/bag); quantity also in kg (4000 / 50 = 80 bags)"},
+
+  {"id": 208, "category": "user_written", "lang": "hinglish", "sender": "Ramesh Khad Bhandar",
+   "text": "Sir dap aur urea dono hai 1340 or 265 Barabanki 150-150 bag",
+   "intent": "new_listing", "vendor": "Ramesh Khad Bhandar", "location": "Barabanki",
+   "items": [{"product": "DAP", "price": 1340, "qty": 150},
+             {"product": "UREA", "price": 265, "qty": 150}],
+   "notes": "Two products in one message: DAP Rs 1340 and Urea Rs 265, both 150 bags; prices come after both product names"},
+
+  {"id": 209, "category": "user_written", "lang": "hinglish", "sender": "Anil Kumar",
+   "text": "lucknow me koi dap de raha h kya 200 bag chaiye jaldi",
+   "intent": "buy", "vendor": null, "location": "Lucknow",
+   "items": [{"product": "DAP", "price": null, "qty": 200}],
+   "notes": "Buy request, urgent tone: 200 bags DAP needed in Lucknow"},
+
+  {"id": 210, "category": "user_written", "lang": "hinglish", "sender": "Mohan Lal Kisan Store",
+   "text": "Vendor D ne jo rate diya tha wo abhi valid h kya",
+   "intent": "price_check", "vendor": null, "location": null,
+   "items": [{"product": null, "price": null, "qty": null}],
+   "notes": "Price check / status query: is Vendor D's earlier rate still valid? No product named"},
+
+  {"id": 211, "category": "user_written", "lang": "en", "sender": "Ramesh Khad Bhandar",
+   "text": "DAP 1350 ✅ confirm Barabanki 200bag",
+   "intent": "confirm_yes", "vendor": null, "location": null, "items": [],
+   "notes": "Vendor confirming an earlier listing read-back ('Haan' equivalent via emoji), repeating the details"},
+
+  {"id": 212, "category": "user_written", "lang": "hinglish", "sender": "Ramesh Khad Bhandar",
+   "text": "nahi galat h sahi rate 1360 hoga",
+   "intent": "confirm_no", "vendor": null, "location": null,
+   "items": [{"product": null, "price": 1360, "qty": null}],
+   "notes": "Correction to the bot's read-back: rejects it and corrects the price to Rs 1360"},
+
+  {"id": 213, "category": "user_written", "lang": "hinglish", "sender": "Verma Beej Bhandar",
+   "text": "Sitapur urea stock km kr do 500 se 350 kr do",
+   "intent": "update", "vendor": "Verma Beej Bhandar", "location": "Sitapur",
+   "items": [{"product": "UREA", "price": null, "qty": 350}],
+   "notes": "Update: reducing stock from 500 to 350 bags"},
+
+  {"id": 214, "category": "user_written", "lang": "hinglish", "sender": "Pradeep Singh",
+   "text": "200 bag dap chaiye best rate bta do jo bhi nearby ho",
+   "intent": "buy", "vendor": null, "location": null,
+   "items": [{"product": "DAP", "price": null, "qty": 200}],
+   "notes": "Buy request with implicit 'best option' ask; no location, infer from sender profile"},
+
+  {"id": 215, "category": "user_written", "lang": "en", "sender": "Sharma Retail",
+   "text": "Good morning, do you have urea available today in Lucknow around 265-270?",
+   "intent": "price_check", "vendor": null, "location": "Lucknow",
+   "items": [{"product": "UREA", "price": null, "qty": null}],
+   "notes": "English, polite: price check / buy intent, ambiguous; no quantity, so labelled price check"},
+
+  {"id": 216, "category": "user_written", "lang": "hinglish", "sender": "Anil Kumar",
+   "text": "vendor a ka dap khatam ho gya kya update kro",
+   "intent": "other", "vendor": null, "location": null, "items": [],
+   "notes": "Third-party message about another vendor's stock; unclear sender intent. Must NOT be treated as removing the sender's own listing"},
+
+  {"id": 217, "category": "user_written", "lang": "en", "sender": "Ramesh Khad Bhandar",
+   "text": "DAP1350rs200bagBarabanki",
+   "intent": "new_listing", "vendor": "Ramesh Khad Bhandar", "location": "Barabanki",
+   "items": [{"product": "DAP", "price": 1350, "qty": 200}],
+   "notes": "No spaces at all: stress-tests field segmentation"},
+
+  {"id": 218, "category": "user_written", "lang": "hinglish", "sender": "Imran Traders",
+   "text": "urea chaiye kitna available h sitapur ya aaspaas",
+   "intent": "buy", "vendor": null, "location": "Sitapur",
+   "items": [{"product": "UREA", "price": null, "qty": null}],
+   "notes": "Buy / price-check hybrid: asking availability in Sitapur 'or nearby' (nearest-cluster fallback); no quantity yet"}
+]
